@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "urban_district_frames",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "name": "Kala Shah Kaku interchange district", "code": 21 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.302359, 31.714478 ], [ 74.333962, 31.722767 ], [ 74.334137, 31.698408 ], [ 74.303577, 31.692832 ], [ 74.302359, 31.714478 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "GT Road north employment corridor", "code": 23 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.275011, 31.702597 ], [ 74.303422, 31.713582 ], [ 74.303577, 31.692832 ], [ 74.274033, 31.692667 ], [ 74.275011, 31.702597 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Ferozewala industrial estate (consolidation)", "code": 25 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.200285, 31.679596 ], [ 74.239252, 31.687954 ], [ 74.239472, 31.660889 ], [ 74.20783, 31.660697 ], [ 74.200285, 31.679596 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Ferozewala technology and research district", "code": 24 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.239252, 31.687954 ], [ 74.266626, 31.695331 ], [ 74.266853, 31.666463 ], [ 74.239428, 31.666302 ], [ 74.239252, 31.687954 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Rangian affordable housing", "code": 22 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.239428, 31.666302 ], [ 74.276347, 31.666517 ], [ 74.276654, 31.626822 ], [ 74.239715, 31.631118 ], [ 74.239428, 31.666302 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Rangian neighbourhood centre", "code": 21 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.20783, 31.660697 ], [ 74.239472, 31.660889 ], [ 74.239715, 31.631118 ], [ 74.209106, 31.634541 ], [ 74.20783, 31.660697 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Faizpur M-2/M-3 mixed-use centre", "code": 21 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.215758, 31.595788 ], [ 74.241055, 31.59594 ], [ 74.24333, 31.575203 ], [ 74.220177, 31.571455 ], [ 74.215758, 31.595788 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Saggian commercial gateway", "code": 23 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.240945, 31.609473 ], [ 74.266245, 31.609621 ], [ 74.266457, 31.582556 ], [ 74.24333, 31.575203 ], [ 74.240945, 31.609473 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Burj Attari affordable housing", "code": 22 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.181174, 31.573016 ], [ 74.215758, 31.595788 ], [ 74.220177, 31.571455 ], [ 74.199257, 31.553282 ], [ 74.181174, 31.573016 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Lakhodair affordable housing", "code": 22 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.423142, 31.639296 ], [ 74.466378, 31.639484 ], [ 74.468626, 31.615134 ], [ 74.430672, 31.61497 ], [ 74.423142, 31.639296 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Mehmood Booti interchange district", "code": 21 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.387358, 31.628303 ], [ 74.423208, 31.62847 ], [ 74.430688, 31.612264 ], [ 74.387488, 31.608455 ], [ 74.387358, 31.628303 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Handu-Natt health and education campus", "code": 26 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.430672, 31.61497 ], [ 74.479153, 31.617884 ], [ 74.479289, 31.593525 ], [ 74.432923, 31.591523 ], [ 74.430672, 31.61497 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Chung-Mohlanwal infill", "code": 21 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.136262, 31.414834 ], [ 74.172882, 31.437631 ], [ 74.18752, 31.448551 ], [ 74.207484, 31.452285 ], [ 74.160609, 31.397853 ], [ 74.139582, 31.396812 ], [ 74.136262, 31.414834 ] ] ] } },
+{ "type": "Feature", "properties": { "name": "Kala Khatai health and education campus", "code": 26 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 74.333962, 31.722767 ], [ 74.352911, 31.730082 ], [ 74.355116, 31.71656 ], [ 74.335127, 31.707436 ], [ 74.333962, 31.722767 ] ] ] } }
+]
+}

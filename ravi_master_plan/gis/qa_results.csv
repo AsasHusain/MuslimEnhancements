@@ -1,0 +1,50 @@
+check,result,detail
+Geometry valid: landuse_zones,PASS,"28 features, 0 invalid or empty"
+Geometry valid: park_boundary,PASS,"2 features, 0 invalid or empty"
+Geometry valid: urban_district_frames,PASS,"14 features, 0 invalid or empty"
+Geometry valid: engineering_lines,PASS,"17 features, 0 invalid or empty"
+Geometry valid: engineering_points,PASS,"51 features, 0 invalid or empty"
+Geometry valid: engineering_areas,PASS,"10 features, 0 invalid or empty"
+Geometry valid: conservation_overlays,PASS,"13 features, 0 invalid or empty"
+Geometry valid: transport_lines,PASS,"5 features, 0 invalid or empty"
+Geometry valid: park_gateways,PASS,"11 features, 0 invalid or empty"
+Geometry valid: river_reaches,PASS,"3 features, 0 invalid or empty"
+Geometry valid: cross_section_lines,PASS,"6 features, 0 invalid or empty"
+Projected CRS,PASS,EPSG:32643 on all layers
+Zones do not overlap,PASS,sum minus union = 0.000 m2
+Zone acreage matches geometry,PASS,max difference 0.048 ac
+Park zones fill park boundary,PASS,mismatch 0.00 ac
+Park area,PASS,"34,493 ac outer, 26,527 ac core"
+RUDA area fully zoned,PASS,"55 ac (0.05%) of edge slivers under 0.6 ac each, from smoothing the 10 m grid; 0.00 ac interior gap"
+Trails and bridges avoid strict reserves,PASS,0.0 m
+Strict reserves inside park,PASS,0.00 ac outside
+Landmark: Babakwal,PASS,0 m from satellite-mapped built-up land
+Landmark: Dandian,PASS,0 m from satellite-mapped built-up land
+Landmark: Mehmood Booti,PASS,0 m from satellite-mapped built-up land
+Landmark: Shahdara Bagh,PASS,0 m from satellite-mapped built-up land
+Landmark: Chung,PASS,0 m from satellite-mapped built-up land
+Landmark: Mohlanwal,PASS,0 m from satellite-mapped built-up land
+Landmark: Maraka,PASS,0 m from satellite-mapped built-up land
+Landmark: Dhana,PASS,0 m from satellite-mapped built-up land
+Landmark: Purani Bheni,PASS,0 m from satellite-mapped built-up land
+Landmark: Ravi Syphon,PASS,44 m from the 2026 river line
+Landmark: Kamran's Baradari,PASS,83 m from the 2026 river line
+Landmark: Hudiara Drain confluence,PASS,"58 m from river line, 3 m from mapped drain"
+Sheet file: RNP_A0_Comprehensive_Master_Plan,PASS,"1189 x 841 mm; scale 1:50,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_01,PASS,"841 x 594 mm; scale 1:130,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_02,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_03,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_04,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 4 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_05,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_06,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 4 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_07,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_08,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_09,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_10,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_11,PASS,"841 x 594 mm; scale 1:30,000, grid and north arrow; 4 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_12,PASS,"841 x 594 mm; scale 1:30,000, grid and north arrow; 4 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_13,PASS,"841 x 594 mm; scale 1:30,000, grid and north arrow; 4 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_14,PASS,"841 x 594 mm; scale 1:75,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_15,PASS,841 x 594 mm; diagram sheet; 4 embedded fonts; 0 links
+Sheet file: RNP_Sheet_16,PASS,"841 x 594 mm; scale 1:100,000, grid and north arrow; 3 embedded fonts; 0 links"
+Sheet file: RNP_Sheet_17,PASS,841 x 594 mm; diagram sheet; 4 embedded fonts; 0 links
