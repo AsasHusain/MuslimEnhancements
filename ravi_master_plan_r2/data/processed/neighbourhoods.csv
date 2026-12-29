@@ -1,0 +1,4 @@
+id,name,use,acres,blocks,dwellings,gross_du_ac,net_du_ac,town_du_ac,model_du_ac,people_ha,FAR_net,FAR_gross,coverage,jobs_ac,model_jobs_ac,streets_pct,open_pct,open_m2_person,school_places,max_storeys
+N1,Mission Kalar station quarter,21,87.4,56,4930.0,56.5,116.2,42.3,41,682,2.48,1.63,0.41,78.6,70,34,12,1.7,1800,8
+N2,Kala Khatai affordable neighbourhood,22,95.1,51,4960.0,52.2,103.8,39.1,38,630,1.51,1.02,0.36,14.1,9,32,12,1.8,1800,6
+N3,Burj Attari mixed-income neighbourhood,33,86.5,48,3570.0,41.3,88.4,31.0,27,499,1.48,0.96,0.35,12.6,8,35,12,2.5,1800,6

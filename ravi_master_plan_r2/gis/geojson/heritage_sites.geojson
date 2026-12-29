@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "heritage_sites",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{ "type": "Feature", "properties": { "name": "Jahangir's Tomb", "status": "verified existing", "source": "Overture Maps (OSM), checked on imagery", "source_date": "2026-12-16", "confidence": "high" }, "geometry": { "type": "Point", "coordinates": [ 74.303141, 31.622575 ] } },
+{ "type": "Feature", "properties": { "name": "Asif Khan's Tomb", "status": "verified existing", "source": "Overture Maps (OSM), checked on imagery", "source_date": "2026-12-16", "confidence": "high" }, "geometry": { "type": "Point", "coordinates": [ 74.297479, 31.622526 ] } },
+{ "type": "Feature", "properties": { "name": "Akbari Sarai", "status": "verified existing", "source": "Overture Maps (OSM), checked on imagery", "source_date": "2026-12-16", "confidence": "high" }, "geometry": { "type": "Point", "coordinates": [ 74.299704, 31.622502 ] } },
+{ "type": "Feature", "properties": { "name": "Kamran's Baradari", "status": "verified existing", "source": "Overture Maps (OSM), checked on imagery", "source_date": "2026-12-16", "confidence": "high" }, "geometry": { "type": "Point", "coordinates": [ 74.293666, 31.606735 ] } }
+]
+}

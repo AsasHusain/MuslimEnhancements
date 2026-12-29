@@ -1,0 +1,11 @@
+household_size_new: 5.2      # assumption: PBS HIES 2024-25 urban mean 5.69, Punjab 5.77, falling with new supply
+vacancy: 0.06
+density:   # gross, per acre of town land including streets, squares and local parks. Tested against the drawn neighbourhood plans.
+  21: {du_ac: 41, jobs_ac: 70}
+  22: {du_ac: 38, jobs_ac: 9}
+  33: {du_ac: 27, jobs_ac: 8}
+  23: {du_ac: 8, jobs_ac: 110}
+  24: {du_ac: 6, jobs_ac: 65}
+  25: {du_ac: 0, jobs_ac: 38}
+  26: {du_ac: 5, jobs_ac: 45}
+  34: {du_ac: 0, jobs_ac: 28}

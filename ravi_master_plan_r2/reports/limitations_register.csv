@@ -1,0 +1,27 @@
+id,subject,limit,effect,remedy
+L01,Flood,"No calibrated hydraulic model. Extents are records of water, not return periods","No flood-safety or capacity claim can be made for any town, bank or channel","Two-dimensional model, specified in section 9"
+L02,River bed,No bathymetry or bank survey,Sections show shape only. No design level is given,Surveyed cross-sections every 250 m and all bank crests
+L03,1988 flood,"EIA gives 576,000 cusecs; press reports about 345,000",The design flood cannot be set,Gauge records from the Punjab Irrigation Department
+L04,2025 flood,"Satellites passed before and after the peak, not at it",Extent and depth are likely under-stated in streets,Field flood marks and agency survey
+L05,Low left bank,"9,745 acres are low and flat but not seen flooded",Kept unbuilt; it may prove safe or unsafe,Model and drainage survey
+L06,Terrain,Surface model has 2-4 m vertical error,Low-ground tests are approximate,Lidar
+L07,Land title,No ownership record was available,"Public, private and disputed land cannot be separated. Costs and timing may change greatly",Title search and household survey
+L08,People on site,Counts come from footprints and a grid that is below the census,Clearance figures are estimates,Door-to-door survey
+L09,Setback line,SB-2 and SB-3 pass through mapped settlement for part of their length,"Some of the line must be a wall or a raised road, or move",Alignment design with residents
+L10,Sediment,No load or bed samples at Shahdara found,No dredging volume or interval is given,"One year of sampling, then yearly"
+L11,Water quality,No open monitoring series found,Stages depend on future measurements,"13 stations, monthly"
+L12,Recharge,Seepage rates and benefit are assumed,Groundwater value is unproven,Test basins and 18 wells
+L13,Ecological flow,"1,000 cusecs is a working target, not a study result",Low-flow success is uncertain,Habitat and flow study
+L14,Species,No survey was made. Habitat is modelled from rules,No species is claimed present unless a source says so,One full year of surveys
+L15,Demography,"Lahore tables on age, migration and shortage not found",Need could be higher or lower than all three paths,Census microdata
+L16,Prices,"Plot, land and build prices are assumptions or single listings",The financial result can move by hundreds of billions,Market study and valuation
+L17,Take-up,"16,000 homes a year is untested",Slow sales delay every phase,Demand survey and pilot quarter
+L18,Market homes,Buyers need more than the top urban quintile average income,Two in three homes may sell slowly without other savings,"Smaller plots, rental, remittance finance"
+L19,Transport,"No traffic counts, timetables or ridership by station",Times are for comparison only,Household travel survey
+L20,Planned metro lines,"Blue, Yellow and Purple alignments not published at usable scale",Not drawn; station overlap possible,Official drawings
+L21,Wastewater sites,Capacities after Babu Sabu are targets. Sewer catchments are not mapped,Service areas are indicative,WASA network data
+L22,Landfills,Mehmood Booti and Lakhodair gas and leachate not measured,Homes nearby need a buffer set by survey,Site investigation
+L23,Social values,"Values of recreation, habitat and time are assumed",Benefit-cost ratios are close to one and uncertain,Local surveys
+L24,Health benefit,Gain from clean water is not valued,The case for treatment is understated in every scenario,Health study
+L25,Town streets,"Freight roads, street grids, graveyards and grid stations are not laid out beyond three samples",Detailed plans are still needed,Town plans
+L26,Open space,Sample neighbourhoods have about 2 m² of local open space a person,Below common standards; depends on town parks,Lower density or more parks

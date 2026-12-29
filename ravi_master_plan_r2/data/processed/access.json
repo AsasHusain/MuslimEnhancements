@@ -1,0 +1,82 @@
+{
+ "existing": {
+  "pop_within_45min_core": 0.20936186611652374,
+  "pop_within_60min_core": 0.3453008234500885,
+  "pop_within_45min_park_gate": 0.12132646143436432,
+  "pop_mean_jobs_60min": 5161.578528093373,
+  "jobs_total": 546894.5198425035,
+  "town_minutes_to_core": {
+   "T1": 103,
+   "T2": 95,
+   "T3": 129,
+   "T4": 68,
+   "T5": 109
+  },
+  "town_jobs_60min": {
+   "T1": 124669,
+   "T2": 32172,
+   "T3": 139900,
+   "T4": 56699,
+   "T5": 81046
+  },
+  "pop_within_800m_station": 1084099.625,
+  "pop_within_1500m_station": 2382344.5
+ },
+ "plan": {
+  "pop_within_45min_core": 0.27797436714172363,
+  "pop_within_60min_core": 0.4386987090110779,
+  "pop_within_45min_park_gate": 0.1803625077009201,
+  "pop_mean_jobs_60min": 13382.5420786006,
+  "jobs_total": 546894.5198425035,
+  "town_minutes_to_core": {
+   "T1": 79,
+   "T2": 77,
+   "T3": 99,
+   "T4": 58,
+   "T5": 84
+  },
+  "town_jobs_60min": {
+   "T1": 160413,
+   "T2": 50379,
+   "T3": 145265,
+   "T4": 65963,
+   "T5": 87820
+  },
+  "pop_within_800m_station": 1586429.0,
+  "pop_within_1500m_station": 3106686.0,
+  "new_homes_within_1000m": 0.4297832563649425,
+  "new_homes_within_1500m": 0.6259161192495903,
+  "new_jobs_within_1500m": 0.48574215003580473
+ },
+ "full": {
+  "pop_within_45min_core": 0.2780517637729645,
+  "pop_within_60min_core": 0.43912672996520996,
+  "pop_within_45min_park_gate": 0.18058854341506958,
+  "pop_mean_jobs_60min": 13474.973932539884,
+  "jobs_total": 546894.5198425035,
+  "town_minutes_to_core": {
+   "T1": 79,
+   "T2": 77,
+   "T3": 98,
+   "T4": 58,
+   "T5": 84
+  },
+  "town_jobs_60min": {
+   "T1": 160413,
+   "T2": 50379,
+   "T3": 145265,
+   "T4": 65963,
+   "T5": 87820
+  },
+  "pop_within_800m_station": 1953074.75,
+  "pop_within_1500m_station": 3675046.0
+ },
+ "car_town_minutes_to_core": {
+  "T1": 32,
+  "T2": 32,
+  "T3": 45,
+  "T4": 30,
+  "T5": 31
+ },
+ "frame_pop": 10940985.0
+}

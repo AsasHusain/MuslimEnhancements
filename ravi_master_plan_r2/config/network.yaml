@@ -1,0 +1,18 @@
+# Transit is routed on mapped roads or existing track only. pts are via points (km E, km N-3400) snapped to the network.
+speeds_kmh: {motorway: 80, trunk: 38, primary: 28, secondary: 24, tertiary: 20, unclassified: 18, residential: 14, living_street: 10}   # assumption: congested daytime door-to-door
+transit: {rail: {speed: 38, wait: 7.5}, metro: {speed: 33, wait: 4}, brt: {speed: 24, wait: 4}, walk_kmh: 4.5, max_walk_m: 1500}
+lines:
+  - {id: OL, name: Orange Line, mode: metro, status: existing, pts: [[446.0,95.1],[444.3,94.9],[442.1,94.6],[440.3,94.0],[438.4,93.6],[437.0,93.2],[436.2,92.8],[434.9,92.5],[433.8,91.0],[432.9,89.6],[432.0,88.0],[431.0,86.4],[430.0,84.7],[428.7,83.1],[428.2,81.3]]}
+  - {id: MB, name: Metrobus (Green Line), mode: brt, status: existing, pts: [[439.3,73.9],[436.1,87.4],[435.4,89.6],[435.0,90.6],[434.2,92.1],[434.2,94.1],[433.9,97.3],[432.7,98.1]]}
+  - {id: SR-1, name: 'Suburban rail: Lahore Junction to Muridke', mode: rail, status: 'proposed service on existing track', pts: [[437.0,93.8],[435.2,95.9],[432.7,99.3],[431.2,109.6],[430.4,114.0]]}
+  - {id: SR-2, name: 'Suburban rail: Shahdara to Mission Kalar and Sheikhupura', mode: rail, status: 'proposed service on existing track', pts: [[432.7,99.3],[429.4,102.7],[425.5,103.9],[419.0,105.9]]}
+  - {id: SR-3, name: 'Suburban rail: Shahdara to Sri Rampura and Narowal', mode: rail, status: 'proposed service on existing track', pts: [[432.7,99.3],[437.0,107.2],[441.5,111.9]]}
+  - {id: SR-4, name: 'Suburban rail: Lahore Junction to Kana Kacha and Raiwind', mode: rail, status: 'proposed service on existing track', pts: [[437.0,93.8],[439.3,88.6],[438.7,83.8],[437.2,80.7],[434.0,74.2]]}
+  - {id: BRT-1, name: 'Metrobus extension: Shahdara to Kala Shah Kaku', mode: brt, status: alternative proposal, pts: [[432.7,98.1],[432.2,102.5],[431.4,109.3]]}
+  - {id: BRT-2, name: 'Sheikhupura Road: Shahdara to Rangian south', mode: brt, status: alternative proposal, pts: [[432.7,98.1],[429.0,99.2],[425.2,100.7]]}
+  - {id: BRT-3, name: 'Bund Road to Saggian, Faizpur and Burj Attari', mode: brt, status: alternative proposal, pts: [[433.1,90.2],[431.6,93.6],[428.7,97.4],[423.6,92.8],[420.6,89.4]]}
+  - {id: BRT-4, name: 'Dera Gujran to Lakhodair', mode: brt, status: alternative proposal, pts: [[446.0,95.1],[446.4,98.4],[448.6,98.4]]}
+  - {id: BRT-5, name: 'Kala Khatai Road: Shahdara to Sri Rampura', mode: brt, status: alternative proposal, pts: [[432.0,101.6],[437.0,105.6],[440.5,108.3],[441.9,111.5]]}
+not_drawn: ['Blue Line, 27 km Valencia to Babu Sabu, approved underground March 2026: alignment not published at survey scale', 'Yellow Line, 24 km Thokar to Harbanspura: alternatives being costed', 'Purple Line, 16 km: alignment not published at survey scale']
+road_bus: {existing_kmh: 13, existing_penalty_min: 10, plan_kmh: 16, plan_penalty_min: 7}   # assumption: rickshaw, Qingqi and wagon today; scheduled feeders in the plan
+commit_yield_pct: 3.0      # policy threshold: yearly travel saving as a share of capital cost

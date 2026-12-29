@@ -1,0 +1,10 @@
+id,name,mode,km,cost_bn,new_residents,new_homes,households_per_bn,benefit_bn_yr,yield_pct,decision
+BRT-5,Kala Khatai Road: Shahdara to Sri Rampura,brt,15.85,52.3,173462,115317,2788,2.62,5.0,commit in stages
+BRT-4,Dera Gujran to Lakhodair,brt,7.17,23.7,78247,51836,2772,1.18,5.0,commit in stages
+BRT-3,"Bund Road to Saggian, Faizpur and Burj Attari",brt,22.12,73.0,408045,69418,1933,2.54,3.5,commit in stages
+SR-2,Suburban rail: Shahdara to Mission Kalar and Sheikhupura,rail,16.95,37.3,64586,55495,1793,1.2,3.2,commit in stages
+BRT-2,Sheikhupura Road: Shahdara to Rangian south,brt,9.64,31.8,166088,10125,1236,0.71,2.2,"safeguard, gate 2"
+SR-4,Suburban rail: Lahore Junction to Kana Kacha and Raiwind,rail,21.71,47.8,217177,0,799,0.69,1.4,"safeguard, gate 2"
+BRT-1,Metrobus extension: Shahdara to Kala Shah Kaku,brt,11.31,37.3,96548,3121,538,0.36,1.0,"safeguard, gate 2"
+SR-1,Suburban rail: Lahore Junction to Muridke,rail,22.19,48.8,88165,0,317,0.28,0.6,"safeguard, gate 2"
+SR-3,Suburban rail: Shahdara to Sri Rampura and Narowal,rail,16.08,35.4,381,0,2,0.0,0.0,"safeguard, gate 2"

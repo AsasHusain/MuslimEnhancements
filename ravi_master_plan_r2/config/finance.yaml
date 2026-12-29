@@ -1,0 +1,67 @@
+# PKR million unless stated; constant 2026 prices. kind: sourced | derived | assumption. low/high drive the Monte Carlo and tornado.
+price_base: 2026
+start: 2027
+years: 60
+inputs:
+  infl:        {v: 0.07, lo: .05, hi: .10, u: per year, kind: assumption, s: 'Long-run CPI. SBP: CPI 9.7% Nov 2026'}
+  rloan:       {v: 0.12, lo: .10, hi: .15, u: per year nominal, kind: sourced, s: 'SBP policy rate 12%, 14 Dec 2026, used as public borrowing cost'}
+  rdisc:       {v: 0.06, lo: .04, hi: .09, u: per year real, kind: assumption, s: 'Real financial discount rate'}
+  land_cost:   {v: 14, lo: 9, hi: 24, u: PKR m per acre, kind: assumption, s: 'Between Zameen ask of Rs 1.5 m per kanal (12) at Kala Shah Kaku and RUDA 2021 package of Rs 9-10 m indexed to 2026 (about 20)'}
+  comp_up:     {v: 0.15, lo: .05, hi: .35, u: share of land cost, kind: assumption, s: 'Crops, structures, livelihood restoration, statutory uplift'}
+  infra:       {v: 20, lo: 14, hi: 30, u: PKR m per acre, kind: assumption, s: 'Streets, water, sewers, drains, power, squares. No published Lahore rate found'}
+  cap:         {v: 16000, lo: 9000, hi: 24000, u: dwellings per year, kind: assumption, s: 'Take-up. About a fifth to a quarter of Lahore District need in the demographic model'}
+  t0:          {v: 3, lo: 2, hi: 7, u: years, kind: assumption, s: 'Years before first serviced plots are leased'}
+  lead:        {v: 4, lo: 3, hi: 6, u: years, kind: assumption, s: 'Land and services are bought this long before lease'}
+  resid_price: {v: 0.75, lo: .45, hi: 1.05, u: PKR m per marla, kind: assumption, s: 'Zameen index: Rs 5.17 m per 5 marla on LDA Road, July 2026 (1.03 per marla), less location discount'}
+  comm_price:  {v: 1.5, lo: .8, hi: 2.4, u: PKR m per marla, kind: assumption, s: 'FBR 2021 commercial on-road value Rs 1.5 m per marla on Sheikhupura Road, not indexed'}
+  ind_price:   {v: 0.35, lo: .2, hi: .55, u: PKR m per marla, kind: assumption, s: 'Asking prices for industrial land on Sheikhupura Road vary from 0.19 to 9'}
+  saleable:    {v: 0.55, lo: .5, hi: .6, u: share of gross, kind: assumption, s: 'Net plots after streets, squares, schools. Checked on drawn neighbourhoods'}
+  aff_share:   {v: 0.40, lo: .3, hi: .5, u: share of dwellings, kind: assumption, s: 'Policy choice'}
+  aff_disc:    {v: 0.75, lo: .6, hi: .9, u: discount on land price, kind: assumption, s: 'Policy choice: land lease at a quarter of market'}
+  aff_sub:     {v: 0.9, lo: .5, hi: 1.5, u: PKR m per affordable dwelling, kind: assumption, s: 'Ceiling of the capital grant in the affordability model, budgeted for every affordable home'}
+  facil:       {v: 0.35, lo: .25, hi: .5, u: PKR m per dwelling, kind: assumption, s: 'Schools, clinics, fire, police, libraries'}
+  ww_unit:     {v: 0.1255, lo: .10, hi: .18, u: PKR m per m3/day, kind: derived, s: 'Babu Sabu: Rs 50.2 bn for 400,000 m3/day'}
+  ww_flow:     {v: 0.95, lo: .8, hi: 1.1, u: m3/day per dwelling, kind: assumption, s: '185 litres a head at 5.2 people'}
+  bund:        {v: 1500, lo: 900, hi: 4650, u: PKR m per km, kind: assumption, s: 'Earth setback embankment. High case is RUDA average: Rs 214 bn for 46 km'}
+  ring:        {v: 260, lo: 150, hi: 600, u: PKR m per km, kind: assumption, s: 'Village ring bund, 2 to 3 m high'}
+  brt_km:      {v: 3300, lo: 1600, hi: 5000, u: PKR m per km, kind: derived, s: 'Yellow Line surface option: Rs 80 bn for 24 km'}
+  rail_km:     {v: 2200, lo: 1200, hi: 4500, u: PKR m per km, kind: assumption, s: 'Signals, platforms, double track gaps, trains on existing right of way'}
+  restore:     {v: 0.4, lo: .2, hi: .8, u: PKR m per acre, kind: assumption, s: 'Native planting, wetland shaping, weed control'}
+  park_fac:    {v: 14000, lo: 8000, hi: 25000, u: PKR m, kind: assumption, s: 'Gateways, trails, station, monitoring network, remediation cells'}
+  park_op:     {v: 0.05, lo: .03, hi: .09, u: PKR m per acre per year, kind: assumption, s: 'Rangers, habitat work, visitor safety, monitoring'}
+  farm_pay:    {v: 0.045, lo: .025, hi: .09, u: PKR m per acre per year, kind: assumption, s: 'Stewardship payment. About a quarter of gross wheat income per acre'}
+  flood_pay:   {v: 0.02, lo: .01, hi: .05, u: PKR m per acre per year, kind: assumption, s: 'Crop-loss fund for flood-storage farmland, average year'}
+  om_civil:    {v: 0.015, lo: .01, hi: .025, u: share of works per year, kind: assumption, s: 'Embankments, channels, structures, survey, sediment'}
+  om_infra:    {v: 0.012, lo: .008, hi: .02, u: share of cumulative per year, kind: assumption, s: 'Maintenance and renewal of town services not met by tariffs'}
+  ww_op:       {v: 0.0105, lo: .007, hi: .016, u: PKR m per m3/day per year, kind: assumption, s: 'Rs 29 per m3: power, sludge, staff, chemicals'}
+  ww_tar:      {v: 0.5, lo: .25, hi: .8, u: share of cost recovered, kind: assumption, s: 'Tariff recovery on wastewater running cost'}
+  brt_op:      {v: 130, lo: 90, hi: 200, u: PKR m per km per year, kind: assumption, s: 'Net of fares. Orange Line subsidy is Rs 7-8 bn for 27 km (about 280)'}
+  service:     {v: 0.018, lo: .010, hi: .03, u: PKR m per dwelling per year, kind: assumption, s: 'Property tax and service charge, Rs 1,500 a month'}
+  comm_tax:    {v: 0.6, lo: .3, hi: 1.0, u: PKR m per acre per year, kind: assumption, s: 'Ground rent and tax on employment land'}
+  capture:     {v: 0.10, lo: 0, hi: .2, u: share of transit capex, kind: assumption, s: 'Station-area value capture outside the towns'}
+  concess:     {v: 350, lo: 150, hi: 700, u: PKR m per year, kind: assumption, s: 'Cafes, boats, parking, events, research fees'}
+  grant:       {v: 0.0, lo: 0, hi: .5, u: share of flood and park capital, kind: assumption, s: 'Zero in the base case. No grant or climate finance is promised'}
+  cont:        {v: 0.20, lo: .10, hi: .35, u: share of capital, kind: assumption, s: 'Contingency'}
+  endow:       {v: 0.05, lo: .03, hi: .08, u: share of land receipts, kind: assumption, s: 'Paid into the conservation endowment'}
+  rendow:      {v: 0.03, lo: .02, hi: .04, u: per year real, kind: assumption, s: 'Endowment real return'}
+cba:
+  rsoc:        {v: 0.08, lo: .05, hi: .12, u: per year real, kind: assumption, s: 'Social discount rate'}
+  scf:         {v: 0.9, lo: .85, hi: 1, u: factor, kind: assumption, s: 'Market to economic price, capital works'}
+  farm_nva:    {v: 0.20, lo: .10, hi: .35, u: PKR m per acre per year, kind: derived, s: 'Double cropped margin. Dawn: basmati net revenue about Rs 200,000; wheat gross Rs 151,497'}
+  serv_ben:    {v: 1.0, lo: .7, hi: 1.2, u: factor on market plot value, kind: assumption, s: 'Willingness to pay for serviced land: housing and business benefit in one line'}
+  aep:         {v: 0.01, lo: .004, hi: .03, u: per year, kind: assumption, s: 'Chance a year that defences in front of building land fail or overtop'}
+  aep_now:     {v: 0.02, lo: .01, hi: .04, u: per year, kind: assumption, s: 'Chance a year of 2025-type flooding today. 2025 was the largest at Shahdara since 1988'}
+  dmg:         {v: 25, lo: 10, hi: 45, u: PKR m per built acre, kind: assumption, s: 'Damage to buildings, contents and business in one event'}
+  tt_ben:      {v: 0.018, lo: .008, hi: .035, u: PKR m per dwelling per year, kind: assumption, s: 'Time and running-cost saving of a home within reach of rapid transit'}
+  visits:      {v: 6.0, lo: 3, hi: 10, u: million per year at year 20, kind: assumption, s: 'Whole park, all gateways'}
+  visit_val:   {v: 250, lo: 100, hi: 450, u: PKR per visit, kind: assumption, s: 'Travel-cost order of magnitude'}
+  eco_val:     {v: 0.04, lo: .01, hi: .1, u: PKR m per acre per year, kind: assumption, s: 'Habitat, carbon, microclimate. Not local valuation'}
+  gw_val:      {v: 8, lo: 3, hi: 20, u: PKR per m3, kind: assumption, s: 'Avoided pumping and deeper wells'}
+  gw_mcm:      {v: 40, lo: 5, hi: 90, u: million m3 per year for the whole R2 park, kind: assumption, s: 'Net extra recharge. Unproven until monitored'}
+  hyp:         {v: 0.03, lo: 0, hi: .08, u: share of new jobs' wages, kind: assumption, s: 'Only the genuinely additional output counted'}
+  wage:        {v: 0.60, lo: .5, hi: .8, u: PKR m per job per year, kind: assumption, s: 'Rs 50,000 a month'}
+  displ:       {v: 1.2, lo: .5, hi: 3, u: PKR m per resident moved, kind: assumption, s: 'Welfare loss beyond compensation'}
+scenario_inputs:         # scenario-specific quantities that are not measured from maps
+  river_works_A: {v: 214000, s: 'RUDA river works, Rs 214 bn for 46 km (Bloom Pakistan, ProPakistani, Sept 2025)'}
+  A_take_up_factor: {v: 1.5, s: 'Assumption in favour of RUDA: waterfront city sells half as fast again'}
+  A_price_factor: {v: 1.15, s: 'Assumption in favour of RUDA: waterfront premium on residential price'}

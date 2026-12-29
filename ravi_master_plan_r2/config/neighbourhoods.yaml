@@ -1,0 +1,10 @@
+# Parameters of the drawn neighbourhoods. All lengths in metres. Buildings are generated on real parcels; densities are then measured.
+block: {long: 96, short: 58}
+street: {local: 9, collector: 16, spine: 26, collector_every: 3}
+units: {net_to_gross: .80, flat_m2: 62, small_flat_m2: 50, row_m2: 95, job_m2_office: 22, job_m2_retail: 30}
+town_share: .75     # neighbourhoods fill about three quarters of town land; the rest is trunk roads, town parks, colleges, works
+park_pairs: 3
+sites:
+  N1: {name: Mission Kalar station quarter, town: T1, use: 21, near: [425.6, 103.6], acres: 95, storeys: [8, 6, 6], row_from: .92, office: .22, retail: .10, flat: flat_m2}
+  N2: {name: Kala Khatai affordable neighbourhood, town: T3, use: 22, near: [442.8, 109.4], acres: 95, storeys: [6, 5, 4], row_from: .60, office: .02, retail: .07, flat: small_flat_m2}
+  N3: {name: Burj Attari mixed-income neighbourhood, town: T5, use: 33, near: [421.6, 89.9], acres: 95, storeys: [6, 5, 4], row_from: .62, office: .02, retail: .07, flat: flat_m2}

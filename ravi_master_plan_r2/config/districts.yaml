@@ -1,0 +1,48 @@
+# Six towns outside the flood envelope. box selects planning cells; uses are filled by capacity-limited nearest-attractor assignment.
+# share = share of town development land; at = attractor (km E, km N-3400).
+names:
+  1: Main river channel (fish habitat)
+  2: Sandbanks and nesting bars (mobile)
+  3: Oxbow lakes and side channels
+  4: Permanent freshwater wetland
+  5: Reedbed
+  6: Seasonal amphibian pools
+  7: Native riverine forest
+  8: Seasonal floodplain grassland
+  10: Conservation agriculture (agreement)
+  11: Ecological restoration area
+  12: Heritage landscape
+  13: Floodable public park
+  14: Low-impact recreation
+  15: Research station
+  16: Treatment and polishing wetland
+  20: Existing settlement, improve in place
+  21: Transit centre, mixed use
+  22: Affordable-led neighbourhood
+  23: Commercial and employment
+  24: Technology, health science and research
+  25: Industry, serviced estate
+  26: Health, education, institutions
+  27: Committed or under construction
+  28: Urban green corridor
+  29: Protected agriculture
+  30: Flood-fringe agriculture, no building
+  31: Wastewater treatment works
+  32: Landfill closure and remediation
+  33: Mixed-income neighbourhood
+  34: Agri-food and logistics hub
+  36: Low-lying farmland, no building until modelled
+towns:
+  T1: {name: Ferozewala-Rangian, box: [423, 431.6, 98.3, 107.5], anchor: Mission Kalar, uses: [[21, .10, 425.6, 103.6], [21, .05, 429.6, 101.6], [25, .16, 425.0, 105.4], [24, .13, 429.4, 105.6], [26, .05, 428.2, 104.0], [23, .05, 427.3, 104.6], [22, .23, 430.2, 100.6], [33, .23, 426.6, 101.0]]}
+  T2: {name: Kala Shah Kaku, box: [431.0, 437.3, 101.0, 110.5], anchor: Kala Shah Kaku, uses: [[21, .20, 435.6, 108.6], [23, .22, 432.4, 107.6], [22, .30, 434.9, 105.0], [33, .28, 435.6, 106.6]]}
+  T3: {name: Kala Khatai-Sri Rampura, box: [437.3, 446.5, 105.0, 114.0], anchor: Sri Rampura, uses: [[21, .13, 441.4, 111.2], [26, .15, 438.4, 109.9], [24, .08, 439.8, 109.4], [34, .12, 445.0, 112.6], [22, .25, 442.6, 109.8], [33, .27, 440.8, 110.0]]}
+  T4: {name: Lakhodair-Mehmood Booti, box: [439.5, 451.0, 94.5, 103.0], anchor: Dera Gujran, uses: [[21, .18, 446.4, 98.4], [26, .14, 449.4, 97.2], [23, .08, 443.6, 98.8], [22, .36, 447.6, 99.6], [33, .24, 448.6, 98.6]]}
+  T5: {name: Faizpur-Burj Attari, box: [414.5, 429.5, 83.0, 98.0], anchor: Faizpur, uses: [[21, .10, 427.4, 94.6], [21, .05, 423.6, 91.8], [34, .12, 426.4, 96.3], [23, .05, 428.0, 93.4], [26, .05, 425.0, 93.6], [22, .30, 425.0, 94.6], [33, .33, 421.0, 89.4]]}
+  T6: {name: Chung-Mohlanwal infill, box: [416.5, 429.0, 73.0, 83.0], anchor: Thokar Niaz Baig, uses: [[21, .35, 419.3, 74.6], [22, .65, 420.0, 75.5]]}
+treatment:   # RUDA 2024 sites: decision on each, plus new sites on dry land
+  adopt_centroids: [[425.3, 82.25], [428.05, 87.28], [430.56, 96.54], [436.56, 98.34], [429.64, 99.65]]
+  adopt_outside_park: [[416.68, 74.18]]      # Hudiara: only the half outside the screening flood extent
+  reject: {W-RUDA-2: "414.5, 75.8: wholly in park, 79% screening flood", W-RUDA-4: "423.8, 83.6: 100% screening flood, in park", W-RUDA-6: "423.6, 87.9: 100% screening flood, in park", W-RUDA-10: "437.8, 100.2: 100% screening flood, in park"}
+  new_cells_near: [[437.9, 108.4], [421.6, 88.0]]
+min_cluster_acres: 150
+enclave: {link_m: 60, min_buildings: 5, buffer_m: 25}

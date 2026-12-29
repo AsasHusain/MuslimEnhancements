@@ -1,0 +1,33 @@
+# Ravi Plan Revision 2: spatial parameters. Every threshold used by src/suitability.py and src/plan_r2.py lives here.
+crs: 32643
+grid: {x0: 405000, y1: 3516000, res: 20, rows: 2400, cols: 2750}
+constraints:            # share of a planning cell allowed before it is excluded
+  max_screening_flood: 0.05
+  max_precautionary_flood_F: 0.10     # optimised plan avoids the wider precautionary envelope too
+  max_precautionary_flood_E: 0.60     # upper scenario accepts it, on condition of modelling and defence
+  max_built: 0.60
+  odour_buffer_m: 300
+stations:               # km E, km N-3400000. status: existing (OSM/Overture) or proposed
+  - [Mission Kalar, 425.5, 103.9, existing rail, Sheikhupura branch]
+  - [Kala Shah Kaku, 431.2, 109.6, existing rail, main line]
+  - [Shahdara Bagh, 432.7, 99.3, existing rail, main line]
+  - [Sri Rampura, 441.5, 111.9, existing rail, Narowal branch]
+  - [Dera Gujran, 446.0, 95.1, existing metro, Orange Line terminus]
+  - [Shahdara Metrobus, 432.7, 98.1, existing BRT, Metrobus terminus]
+criteria:               # weight sets sum to 1. s = higher is better after scaling
+  flood_margin:   {what: "height above river-connected low ground, m, 0.5 to 4"}
+  transit:        {what: "distance to station, km, 6 to 0.8"}
+  road:           {what: "distance to motorway, trunk or primary road, km, 4 to 0.3"}
+  contiguity:     {what: "distance to existing settlement, km, 2 to 0.1"}
+  commitment:     {what: "RUDA 2024 zone: infill or industrial 1, brown 0.5, green or forest 0"}
+  farmland:       {what: "inverse of crop vigour and soil index"}
+  ecology:        {what: "distance to park or mapped forest, km, 0.1 to 1.5"}
+  servicing:      {what: "distance to treatment site, km, 8 to 1"}
+weights:
+  balanced:  {flood_margin: .20, transit: .20, road: .10, contiguity: .12, commitment: .08, farmland: .12, ecology: .10, servicing: .08}
+  growth:    {flood_margin: .12, transit: .25, road: .20, contiguity: .15, commitment: .12, farmland: .03, ecology: .03, servicing: .10}
+  farming:   {flood_margin: .15, transit: .12, road: .06, contiguity: .15, commitment: .05, farmland: .32, ecology: .10, servicing: .05}
+  nature:    {flood_margin: .28, transit: .12, road: .04, contiguity: .12, commitment: .03, farmland: .12, ecology: .24, servicing: .05}
+monte_carlo: {runs: 1000, concentration: 12, seed: 43}
+scenarios: {C: 17500, D: 20000, E: 25000}
+optimised: {robust_frequency: 0.60, mc_target_acres: 20000}

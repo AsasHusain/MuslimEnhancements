@@ -1,0 +1,20 @@
+subject,revision_1,revision_2,reason
+Towns,"About 11,900 acres","18,413 acres in five towns","Need to 2075, tested by six scenarios"
+Suitability,Expert choice of districts,"Eight criteria, four weight sets, 1,000 random weight draws",Makes the choice open to challenge
+Park total,"34,493 acres","32,977 acres",758 acres are hamlets that Revision 1 missed; 753 acres became treatment works
+Hamlets in the park,"5,396 buildings overlooked","Cut out of the park. About 1,760 scattered buildings remain",New footprint data
+Forest,"5,242 acres","4,653 acres",Planting removed from the moving river belt
+Basins,Described as flood retention,Described as local storage,They would fill in 48 minutes at the 2025 peak
+Weir,In the plan,"Option only, gate 3",Clean inflow and a model come first
+Setback banks,One programme,"Priority 1, priority 2 and conditional",People at risk today come first
+SB-3 and SC-3,Crossed the Babu Sabu land,Moved to the river side of it,Land-use conflict
+Wastewater,Sites from an older drawing,"Six RUDA 2024 sites in whole or part, two new",Capacity and flood checks; four RUDA sites rejected
+Wetlands,Presented as treatment,Presented as polishing only,They can handle about 12% of the flow
+Transit,Schematic lines,"Eleven lines on mapped roads and track, ranked; four committed",Network model
+Neighbourhoods,None,Three plans with measured density,Tests whether density is liveable
+Housing,Totals only,Six home types tested against incomes,Affordability
+Money,Not modelled,"60-year finance and social models, 3,000 random runs",Feasibility
+RUDA comparison,EIA drawings,July 2024 zoning plan,Newer official source
+Database,Several files,"One GeoPackage, 29 layers, each with source, date, status and confidence",Consistency
+River history,2018 and 2026,"1989, 1999, 2009, 2018, 2026",Channel movement
+Flood extents,One envelope,"Confirmed, screening, precautionary",Separates evidence from caution

@@ -1,0 +1,29 @@
+id,source,publisher_date,precision,used_for,limit,link
+S01,"RUDA zoning plan, drawing D&BC/HS-03, 15 July 2024","RUDA and NESPAK, 2024","1:50,000; 2.6 m grid residual, median 7 m from mapped motorways","RUDA scenario, comparison",Digitised from a PDF. Not a cadastral record,https://ravicity.pk
+S02,RUDA area of authority map,"RUDA, 2020-21",28 m root-mean-square residual,Study boundary,Georeferenced from an image,https://ruda.gov.pk
+S03,"RUDA environmental impact assessment, Phase I","RUDA consultants, 2021",Report tables,"River flow, barrage levels, ecological flow, costs",Flow averages are for 2001-2013. 1988 peak conflicts with press figures,https://epd.punjab.gov.pk
+S04,"Overture Maps 2026-12-16: roads, rail, drains, places, land use","Overture Maps Foundation, 2026",About 5-10 m,"Networks, access model, base maps",Drains are incomplete. Road width is not mapped,https://overturemaps.org
+S05,"Overture building footprints, 1.29 million in the frame","OSM, Google, Microsoft via Overture, 2026-12-16",About 5 m,"Settlement, exposure, clearance counts",Includes sheds. New buildings may be missing,https://overturemaps.org
+S06,Meta high-resolution population grid,Meta and CIESIN,30 m,Residents by zone,Total is below the 2023 census. Counts are low by an unknown amount,https://dataforgood.facebook.com
+S07,"Sentinel-1 radar, 2025, 15 scenes","Copernicus, June-Sept 2025",10-20 m,2025 flood extent,The satellite did not pass at the peak. Flooded streets are under-seen,https://dataspace.copernicus.eu
+S08,Global Surface Water 1984-2021,EC Joint Research Centre,30 m,Historic water,Clouds hide some floods,https://global-surface-water.appspot.com
+S09,"Landsat 5, 1989, 1999, 2009",USGS,30 m,River movement,One low-water image a decade; 1999 was at higher water,https://earthexplorer.usgs.gov
+S10,"Sentinel-2, 2018-2026",Copernicus,10 m,"River 2018 and 2026, crops, base images","Three seasons, not a crop survey",https://dataspace.copernicus.eu
+S11,GLO-30 elevation model,"Copernicus, 2011-15 data",30 m; vertical error of about 2-4 m,"Terrain, sections, low ground",Shows roofs and trees. No river bed,https://dataspace.copernicus.eu
+S12,WorldCover 2021,European Space Agency,10 m,Land cover,Class accuracy about 75% worldwide,https://esa-worldcover.org
+S13,SoilGrids clay fraction,ISRIC,250 m,Farm index,Coarse; ranks land only,https://soilgrids.org
+S14,NASA POWER monthly climate 1981-2025,NASA,About 50 km,Rain and evaporation,One regional cell; evaporation by the Hargreaves formula,https://power.larc.nasa.gov
+S15,Household Integrated Economic Survey 2024-25,Pakistan Bureau of Statistics,Urban Pakistan,"Household size, income by quintile",No Lahore quintiles found,https://www.pbs.gov.pk/wp-content/uploads/2020/07/HIES-2024-25-Report-Final-1.pdf
+S16,Babu Sabu due-diligence report,"AIIB, 2025",Report,"Sewage flow, land, capacity, BOD",Design may change,https://aiib.org/en/projects/details/2025/_download/Pakistan/Environmental-and-Social-Due-Diligence-Report-ESDDR.pdf
+S17,"Census 2017 and 2023, Lahore District","PBS, as reported by press",District,Growth paths,Census table pages could not be reached,https://www.pbs.gov.pk
+S18,Policy rate and inflation,"State Bank of Pakistan, 14 Dec 2026",National,Loan cost,Will change,https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf
+S19,Basmati and wheat margins,"Dawn, 2024 and later",Per acre,Farm value,Press figures. Vegetables and fodder not found,https://www.dawn.com/news/1800777
+S20,"Farm land asking price, Kala Shah Kaku",Zameen listing,One listing,Land cost,"Asking price, not a sale",https://www.zameen.com/Property/lahore_ferozewala_kala_shah_kaku_main_motarway_land_available_for_sale-54196873-16853-2.html
+S21,"RUDA compensation package, 2021",Dawn; Zameen News,Per acre,"Land cost, equity",Press reports,https://dawn.com/news/1644703
+S22,"Farmers refused Rs 200,000 an acre","Dawn, 2021",Report,Equity,Press report,https://dawn.com/news/print/1610340
+S23,Orange Line subsidy,"Dawn, 2025; ProPakistani, 2025",Per year,Transit running cost,Press figures,https://www.dawn.com/news/1954150
+S24,Lahore Master Plan 2050 status,"Dawn, 2022-23",Report,Metropolitan context,Suspended by the High Court in January 2023,https://www.dawn.com/news/1682303
+S25,Fish of the Ravi in low flow: 50 species at 8 sites,Researchers Links journal,"8 sites, 2020",Ecology baseline,"Sites include Balloki, outside the plan",https://researcherslinks.com/current-issues/Fish-Abundance-and-Diversity-During-Low/20/1/9798/html
+S26,Fish barcoding at Balloki: 15 species,UMT journal,One site,Ecology baseline,Downstream of the plan,https://journals.umt.edu.pk/index.php/CTO/article/download/5908/2949
+S27,"Groundwater fall, central Lahore, 24.28 m to 41.83 m, 2000-2019",Research Square preprint rs-10879876,Study wells,Groundwater,Preprint. Few wells,https://www.researchsquare.com
+S28,"RUDA river works, Rs 214 bn for 46 km","Bloom Pakistan; ProPakistani, 2025",Total,RUDA scenario,Press figure; scope not itemised,https://propakistani.pk
