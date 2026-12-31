@@ -2,7 +2,7 @@
 
 *What can be saved for wildlife if RUDA's channel, barrages and city are all built. A planning study, December 2026.*
 
-RUDA's plan puts the Ravi in a channel 1,000 m wide behind flood banks, holds it with three barrages, and builds a city on both sides. This study accepts all of that. It asks how much river life can survive inside it, and which changes RUDA would have to make.
+RUDA's plan puts the Ravi in a channel 1,000 m wide behind flood banks, holds it with three barrages, and builds a city on both sides. That is a bad plan for the river, and the objections to it are set out below. The rest of this study assumes it goes ahead anyway. It asks how much river life can survive inside it, and which changes RUDA would have to make.
 
 **The answer.** The river forest can come through larger than it is now. The river animals cannot. With every measure here in place, turtle habitat ends at about 36% of today's area, and nesting river birds and waterbirds at about 41%. As RUDA has drawn it, all three groups fall to about 20%. The measures roughly double what is left, and they stop short of today's river because a fixed channel has less room for sandbanks and shallow water.
 
@@ -36,6 +36,76 @@ The corrected map shows something worth fixing in RUDA's own plan. Its flood ban
 
 ![](maps/4_corrected_ruda_south.jpg)
 
+## Objections to RUDA's plan
+
+RUDA's plan, as drawn, is a bad plan for the river. Some of the problems it names are real. The barrages and the channel do not solve most of them, and its own assessment leaves the main questions open. Section numbers below refer to RUDA's environmental impact assessment for Phase I.
+
+### What RUDA says it is for
+
+| RUDA's reason | Is the problem real? | Does the plan fix it? |
+|---|---|---|
+| The river is dead from sewage and needs reviving | Yes, the pollution at Shahdara is severe | Only the treatment plants fix this. They can be built without barrages |
+| Lahore needs protection from a flood of 586,000 cusecs | Yes, Lahore flooded in August 2025 | Banks protect land behind them. Building a new city there puts far more people at risk if one fails |
+| The river runs low in winter, so hold it in a lake | Yes | A lake holds water that has already arrived. It adds none, and it loses some to evaporation |
+| Lahore's groundwater is falling | Yes | Partly. A lake does leak into the ground, but dirty water leaks too, and paving farmland cuts recharge |
+| Lahore needs planned housing | Yes | It could be built on ground that does not flood |
+
+### Objection 1: It destroys the habitat it promises to revive
+
+RUDA's assessment names turtle nesting ground among the habitat that will be lost, and says the impact "will be permanent" (6.3.2). Its remedy is to plant grass on the banks, but softshell turtles nest in open sand. By my estimate, RUDA's plan at full build-out leaves about a fifth of today's habitat for turtles, for nesting river birds and for waterbirds.
+
+The case for the project rests on the claim that life in the river "has all gone" (2.2). The same assessment then lists the fish, turtles and birds that live there.
+
+**Ask:** withdraw the claim, count the nests, and redesign the banks before any more are built.
+
+### Objection 2: The cost case is missing
+
+Phase I alone is priced at PKR 61 billion for 14 km of channel and one barrage (4.8). RUDA says it chose the option with the lowest cost, but it publishes no figures for the options it rejected (2.6). Its "no project" option gets about one page and no costs. I found no figure for removing silt or for supplying water in the dry months.
+
+Environmental management is budgeted at PKR 20.42 million for a year (7.22). Over ten years that is about 0.3% of the Phase I cost.
+
+There is another plan to compare it with. The Asian Development Bank's plan to restore the whole Ravi basin costs an estimated $5.4 billion, with $960 million for its first phase. It proposes a national park along the river. It covers a far larger area and builds no city, so the two totals cannot be set side by side. RUDA should still explain why its approach gives better value for the river.
+
+**Ask:** publish the full cost of each option, including silt removal, water supply, treatment and flood risk over 50 years.
+
+### Objection 3: It creates a permanent need to dig out silt
+
+The assessment says the barrage will slow the river and drop its silt behind the gates, and that the river will cut deeper downstream (6.4.1). It relies on floods to flush the silt, and says "steps must be taken" if they do not. It does not say what those steps are. The plan for managing silt is left until later.
+
+That leaves the door open to dredging, year after year, with no limit. Dredged sand has a market value, and the sandbanks are where turtles and terns nest. RUDA's own ecological study warns that a deepened riverbed lowers the groundwater around it.
+
+I found no evidence that RUDA intends to use the project to sell sand, and this objection does not claim it. The point is that nothing in the documents I read rules it out.
+
+**Ask:** publish the yearly silt volume, who removes it, where it goes and who is paid. Ban the sale of sand from the project. Ban digging on nesting banks. Let an outside body measure what is taken.
+
+### Objection 4: Basic figures do not add up
+
+- **The riverbed.** RUDA says the bed "will be raised about 9 meters" along 14 km (4.10.1). Its barrage sill is set at 671 to 676 ft, about the level of the river there today. A bed 9 m higher would stand at 700 ft or more, above the lake's own maximum level of 698.45 ft. Taken literally it would also need about 126 million cubic metres of fill, and I found no source given for it.
+- **The water.** RUDA says the lake holds 0.22 million acre-feet (4.10.3). Spread over 14 km by 1,000 m, that needs an average depth of 19 m. The lake is about 7 m deep at the barrage and shallower upstream.
+- **The width.** The summary gives the lake as 1,000 m wide and the main text gives 1,200 m, with the same volume.
+
+These may be drafting errors. They still have to be corrected, because water supply, water quality and silt all depend on them.
+
+**Ask:** corrected drawings and volumes, checked by an independent engineer.
+
+### Objection 5: Winter water is not secured
+
+RUDA expects to need up to 450 extra cusecs at the driest times between October and May (4.10.4). It says there is enough water 90% of the time, but its flow records stop in 2013. Since then India has completed the Shahpurkandi dam upstream. The source of the extra water is still "to be checked".
+
+**Ask:** a signed water allocation, and new calculations with flows after the dam, before barrage 1 is closed.
+
+### Objection 6: It was assessed in pieces
+
+The scheme has three barrages and 46 km of channel. This assessment covers one barrage and 14 km. Silt, fish movement and floods act along the whole river, so the full effect has not been shown in this document.
+
+**Ask:** one assessment for all three barrages, the channel and the city together.
+
+### Objection 7: The legal basis is unsettled
+
+The Lahore High Court struck down the project in January 2022, citing the missing master plan and unlawful land acquisition. The Supreme Court then let work go on, on land already acquired and paid for. I found no report of a final ruling. Check the current position with a lawyer before relying on this point.
+
+**Ask:** no work on land whose owners have not been paid.
+
 ## What the channel is built over
 
 RUDA's channel sits on the present river. Inside its river zone today there are about 2,600 acres of water, 2,500 acres of bare sandbank, 530 acres of wetland, 440 acres of trees and 4,300 acres of crops. The sandbanks are the hardest loss to replace. Turtles and terns nest on them, and RUDA's impact assessment says the turtles' nesting banks will be lost permanently.
@@ -68,7 +138,7 @@ The national water research council (PCRWR) described this reach as "almost near
 
 ### City pond, 14 km above barrage 1
 
-This is the pond Lahore was promised, and it stays. RUDA plans to raise the bed by about 9 m here. Some of that fill should be shaped into reed shelves, shallows and low islands where sandbanks stand now. That leaves 1,874 acres of deep open water for boats. The islands are kept bare for nesting birds.
+This is the pond Lahore was promised, and it stays. The sand and earth dug out for the banks and barrage should be shaped into reed shelves, shallows and low islands where sandbanks stand now. That leaves 1,874 acres of deep open water for boats. The islands are kept bare for nesting birds.
 
 Reeds should line most of the bank, with gaps at the ghats and landings. RUDA's impact assessment suggests releasing grass carp and common carp to eat water weeds. Both are foreign species, and common carp stir up mud and uproot plants. Weeds should be cut and carried away instead.
 
@@ -190,7 +260,7 @@ For turtles and sandbank birds, the shortfall has to be made up elsewhere. The b
 | **Now** | Survey nesting turtles and birds for a full year, starting in February 2027 |
 | **Now** | End both riverside roads at barrage 3 |
 | **Before barrage 1 closes** | Sewage treatment working on every drain into the pond; an agreed minimum flow; the bypass open |
-| **Before barrage 1 closes** | Reed shelves and islands shaped from the bed fill, while machines are on site |
+| **Before barrage 1 closes** | Reed shelves and islands shaped from excavated sand, while machines are on site |
 | **Before any other barrage** | Three years of results from barrage 1 |
 | **By law** | The Syphon basin and Rakh Jhok declared protected, with grazing, fishing and farming rights written in |
 | **Every year** | Publish flow, oxygen, nest counts and catch records |
@@ -202,6 +272,7 @@ If RUDA grants only three things, they should be one pond instead of three, clea
 - RUDA's zones were traced from published drawings, so edges can be off by some tens of metres.
 - The river layout is a target. The river will move sand after every flood, and the plan should follow it.
 - Nobody has mapped the turtle and tern nests here in anything I could find. RUDA and PCRWR list species seen, without nest or population counts.
+- RUDA's statement that the bed will be raised by 9 m conflicts with its own lake level, so the plan here does not depend on it.
 - Bridges, power lines and land ownership inside the links were not checked.
 - Costs were not estimated, apart from the land taken from building.
 - The flood, depth and pond figures are screening estimates.
@@ -217,4 +288,7 @@ If RUDA grants only three things, they should be one pond instead of three, clea
 - [DVWK (2002), *Fish Passes*](https://www.calsalmon.org/sites/default/files/files/DVWK.2002.Fish_Passes_Design_dimensions_and_monitoring.pdf)
 - [Arrests for turtle poaching on the Ravi, Express Tribune](https://tribune.com.pk/story/2487763/entertainment)
 - [Shahpurkandi dam, The Tribune (India)](https://www.tribuneindia.com/news/punjab/shahpurkandi-dam-ready-capacity-testing-underway)
+- Asian Development Bank, *Pakistan's River Ravi Eco-Revitalization Master Plan*
+- [Supreme Court order of 2022, Dawn](https://www.dawn.com/news/1672512); [Lahore High Court order challenged, Express Tribune](https://tribune.com.pk/story/2340667/lhc-order-on-ravi-project-challenged-in-sc)
+- [August 2025 floods in Lahore, Dawn](https://www.dawn.com/news/1938079/five-lahore-localities-flooded-by-the-ravi)
 - Copernicus Sentinel-2; Landsat; JRC Global Surface Water; OpenStreetMap contributors and Overture Maps
