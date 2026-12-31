@@ -8,7 +8,7 @@ for k,(x,y,t) in LB.items():
     on=k in('RT','RD','LP','PD','WS'); m.text(x,y,t,54 if k in('RT','JF','RD') else 44,'Bold','#163c25','#fbf8ef',8); n=t.count('\n'); m.text(x,y-(270 if k in('RT','JF','RD') else 235+n*175),f'{ac[k]:,.0f} acres',32,'Medium','#163c25','#fbf8ef',6)
 for r in LY['gates'].itertuples():
     X,Y=m.px((r.geometry.x,r.geometry.y)); R=17 if r.kind=='main' else 12; m.d.ellipse((X-R,Y-R,X+R,Y+R),fill='#c8452c',outline='#fff',width=4)
-G_={'Jallo station gate':(280,240,'Jallo station: main gate','lm'),'Wagah gate':(-250,150,'Wagah gate','rm'),'Taqipur station gate':(-150,230,'Taqipur station','mm')}
+G_={'Jallo station gate':(280,240,'Jallo station: main gate','lm'),'Wagha gate':(-250,150,'Wagha gate','rm'),'Taqipur station gate':(-150,230,'Taqipur station','mm')}
 for r in LY['gates'].itertuples():
     if r.name in G_ or True:
         if r.name in G_: dx,dy,t,a=G_[r.name]; m.text(r.geometry.x+dx,r.geometry.y+dy,t,30,'SemiBold','#8f2a17','#fbf8ef',6,anchor=a)
@@ -23,7 +23,7 @@ dv=lay('division'); hp=LY['reserves'].union_all() if hasattr(LY['reserves'],'uni
 for n,dx,dy in V:
     q=dv[dv.en==n]
     if len(q)==0: sk.append(n+'?'); continue
-    g=q.geometry.iloc[0]; nm={'Manhala':'Manhala','Tirrah':'Tehra','Paragon city':'Paragon City','Lila Pur':'Lila Pur village','Padday':'Padday village'}.get(n,n)
+    g=q.geometry.iloc[0]; nm={'Manhala':'Manhala','Tirrah':'Tehra','Wagah':'Wagha','Paragon city':'Paragon City','Lila Pur':'Lila Pur village','Padday':'Padday village'}.get(n,n)
     if not any(m.text(g.x+a,g.y+b_,nm,28,'Medium','#3b352d','#fbf8ef',5,force=False) for a,b_ in((0,0),(0,-200),(0,200),(350,0),(-350,0))): sk.append(n)
 print('skipped',sk)
 m.text(461300,3494500,'INDIA',52,'SemiBold','#8d8579',None)

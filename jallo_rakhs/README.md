@@ -4,7 +4,7 @@ A plan for nine public reserves in eastern Lahore: 5,197 acres in 299 numbered p
 
 - `The_Rakhs_of_Jallo.pdf`: the full plan with the plot register
 - `Rakhs_of_Jallo_Plot_Register.xlsx`: every plot, what is there now, what it becomes, how it is secured
-- `maps/`: five maps
+- `maps/`: five overview maps; `maps/closeups/`: one map for each reserve, with plot numbers
 - `gis/jallo.gpkg`: plots, habitats, links, trails, gates, homes kept (UTM 43N); `gis/plots.gpkg`: plots with register text
 - `src/`: scripts
 

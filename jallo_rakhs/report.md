@@ -127,7 +127,7 @@ Jallo is already where eastern Lahore goes on a Sunday. The plan spreads that ou
 | Taqipur station | Rail halt | Pond walks, permit fishing at one pond |
 | Manhala | Manhala road | Boardwalk usable by wheelchairs, two bird hides, village food street |
 | Padday | Village road | Grove walks, guest rooms in village homes |
-| Wagah | GT Road | Stream walk before the flag ceremony |
+| Wagha | GT Road | Stream walk before the flag ceremony |
 | Ichogil | Village road | Small gate, one hide |
 
 - **The Rakh circuit** is a 29 km loop: Jallo, Rakh Tehra, the canal bank, Rakh Dhuri, Manhala, Lila Pur, and back along the railway.
@@ -135,7 +135,7 @@ Jallo is already where eastern Lahore goes on a Sunday. The plan spreads that ou
 - **Families come first.** Women guards at every gate, clean toilets, benches in shade, lights only near the main gate, last entry before sunset.
 - **No new resorts, zoos or theme parks.** Food stalls go to village families at a low fixed rent.
 
-The stream path north of Wagah runs close to the border. It opens only if the Rangers agree, and by permit if they ask for that.
+The stream path north of Wagha runs close to the border. It opens only if the Rangers agree, and by permit if they ask for that.
 
 ## The ecology
 
@@ -206,9 +206,35 @@ Money could come from the provincial budget, a charge on new housing schemes in 
 - **Richer visitors push out poorer ones.** Free entry, trains and village stalls are written into the trust's rules for that reason.
 - **Mosquitoes.** Ponds need fish, clean edges and moving water.
 
+## Each reserve close up
+
+Plot numbers match the register at the end.
+
+![Jallo Forest](maps/closeups/1_jallo_forest.jpg)
+
+![Rakh Tehra](maps/closeups/2_rakh_tehra.jpg)
+
+![Rakh Dhuri](maps/closeups/3_rakh_dhuri.jpg)
+
+![Lila Pur](maps/closeups/4_lila_pur.jpg)
+
+![Manhala Wetlands](maps/closeups/5_manhala_wetlands.jpg)
+
+![Padday Grove](maps/closeups/6_padday_grove.jpg)
+
+![Ichogil Mouth](maps/closeups/7_ichogil_mouth.jpg)
+
+![Wasoyan Hay Meadows](maps/closeups/8_wasoyan_hay_meadows.jpg)
+
+![Hudiara Cleaning Marsh](maps/closeups/9_hudiara_cleaning_marsh.jpg)
+
 ## What has to be checked before anyone builds
 
 The maps come from satellite images and public map data. They show where a reserve could fit. They do not prove ownership, soil quality, groundwater depth or flood behaviour. Pond sites, forest boundaries and every plot need a ground survey, and the villages have to be asked. The numbers for jobs, water and cost are estimates for planning.
+
+## Place names
+
+Tehra, Jallo and Wagha are spelled as the Forest Department spells them. Its pages do not mention the other villages, so those names follow OpenStreetMap.
 
 ## Sources
 
