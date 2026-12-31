@@ -17,7 +17,7 @@ A proposal to the Forest, Wildlife and Fisheries Department, Government of the P
 
 Lahore was once surrounded by rakhs, tracts of thorn forest and grazing land kept as reserves. Most have been cleared, irrigated or built over. Natural thorn forest has almost disappeared from the Punjab plains [1].
 
-At Jallo, part of a rakh survives as public forest. The Department records that 837 acres were a reserve forest from 1922, managed for timber, fuelwood and research, and that the park was established over 456 acres under schemes that began in 1978 [2]. The Department's 2014 forest atlas lists it as "Jallo Park / Rakh Tehra", a reserved forest of 456 acres [3]. The published record does not say what became of the other 381 acres.
+At Jallo, part of a rakh survives as public forest. The Department records that 837 acres were a reserve forest from 1922, managed for timber, fuelwood and research, and that the park was established over 456 acres under schemes that began in 1978 [2]. The Department's 2014 forest atlas lists it as "Jallo Park / Rakh Tehra", a reserved forest of 456 acres [3]. The Department's page for the wildlife park at Jallo names the 837-acre reserve "Tehra Forest" [11]. The published record does not say what became of the other 381 acres.
 
 The park is well placed. It lies beside the Lahore to Wagha railway, with a station at its northern edge, and is free to enter [2]. About 940,000 people live within 5 km of the park and Rakh Tehra (Annex C). To the south the land is still mostly farmed (Figure 1). Housing schemes are approaching from the south and west. If the forest is to grow, this is the direction in which it can, and the opportunity will not last.
 
@@ -56,13 +56,15 @@ The study area has two parts: Jallo Park as it is mapped today, about 401 acres,
 
 The park is mainly tree-covered. Its western end is open. The Department counts more than 120 species of trees, bushes and climbers [2], and a 2015 survey recorded 65 species of birds [8]. The share of native trees has not been published and would be measured in Stage 1.
 
+Jallo also has a zoo. The Department's wildlife park, built between 1981 and 1986, covers 43 acres, with a breeding section, a drive-in zoo, aviaries, a pheasantry and enclosures for deer, monkeys, bears and crocodiles [11]. Lions and tigers were moved there from Lahore in 2023 while the city's zoo and safari park were rebuilt, and a lion safari was built [12]. In 2023 the park was reported to be run in sections by the Forest Department, the Parks and Horticulture Authority and the Wildlife Department [12]. The zoo's boundary is not in the map data used here, so the acres given for the park include it.
+
 The first block is working farmland with scattered trees. Homes inside its outline have been left out of the plots. Some small structures remain, and each would be visited. Any that is lived in would also be left out. Ownership, tenancy and grazing rights are not known. Nobody living or farming there has yet been consulted. That is the most important task of Stage 1.
 
 ## 4. What is proposed
 
 ### 4.1 Forest and grassland
 
-Restoration would follow the vegetation native to these plains. Healthy trees of every species would stay. In the park, native trees would be planted in gaps and open ground, and invasive species such as paper mulberry, where present, would be removed gradually, so that shade is never lost at once.
+Restoration would follow the vegetation native to these plains. Healthy trees of every species would stay. In the park, native trees would be planted in gaps and open ground, and invasive species such as paper mulberry, where present, would be removed gradually, so that shade is never lost at once. The zoo would stay as it is. No planting or path would be put inside it without the agreement of its managers, and planted ground beside it would be fenced from its animals.
 
 ::: {.tcap}
 **Table 2.** Proposed habitats, in acres, and their main plants.
@@ -151,7 +153,7 @@ Stage 1 would be funded as a PC-II, with the planting met from the Jallo scheme 
 
 ## 8. Management
 
-- **Steering committee.** Chaired by the Secretary or a nominee, with the Directors General of Wildlife and Parks and of Forests, the Planning and Development Board, the Irrigation Department, the Lahore Development Authority and two members chosen by the villages.
+- **Steering committee.** Chaired by the Secretary or a nominee, with the Directors General of Wildlife and Parks and of Forests, the Planning and Development Board, the Parks and Horticulture Authority, the Irrigation Department, the Lahore Development Authority and two members chosen by the villages.
 - **Project office.** A project director from the Department, a small technical team, and four community officers, at least two of them women.
 - **Village committee.** Owners, tenants, farm workers, herders and women from Tehra, Bhagwanpura, Jallo and Mandian Wala. It would agree the grazing rota, the use of fodder and fallen wood, hiring, and the rules for stalls.
 - **Independent partner.** A university or conservation body to carry out the wildlife surveys and publish them.
@@ -219,6 +221,8 @@ The Department is asked to:
 8. *Assessment of Seasonal Distribution and Threats to Avian Fauna of Lahore* (survey of 2015). [researchgate.net/publication/323211990](https://www.researchgate.net/publication/323211990_Assessment_of_Seasonal_Distribution_and_Threats_to_Avian_Fauna_of_Lahore_Safari_Zoo)
 9. Property portal listings, Barki Road and Jallo, seen December 2026. [lamudi.pk](https://www.lamudi.pk/lahore/agricultural-land-for-sale-in-barki-road-c55552/)
 10. *Situationer: Punjab set to launch land-lease scheme amid concerns*. Dawn. [dawn.com/news/1999307](https://www.dawn.com/news/1999307)
+11. Forest, Wildlife and Fisheries Department, Punjab. *Jallo Wildlife Park*. [fw.punjab.gov.pk/wp_jallo](https://fw.punjab.gov.pk/wp_jallo)
+12. Asif Mehmood (21 November 2023). *Lion safari, wildlife upgrades draw crowds*. The Express Tribune. [tribune.com.pk/story/2447402](https://tribune.com.pk/story/2447402/entertainment)
 :::
 
 ## Annex A. Draft PC-II {.annex}
@@ -293,7 +297,7 @@ Plots were drawn from satellite images along visible field edges, tracks and roa
 
 ## Annex C. Methods and limits {.annex}
 
-**Boundaries and buildings.** Roads, railways, canals and place names come from OpenStreetMap, and building footprints from open datasets, both through Overture Maps (December 2026). The outline of the park is the one mapped there and has not been checked against forest records. It measures 401 acres, against the 456 acres the Department gives.
+**Boundaries and buildings.** Roads, railways, canals and place names come from OpenStreetMap, and building footprints from open datasets, both through Overture Maps (December 2026). The outline of the park is the one mapped there and has not been checked against forest records. It measures 401 acres, against the 456 acres the Department gives. The 43-acre zoo is not marked separately.
 
 **Land cover.** Sentinel-2 images of 15 February, 1 May, 3 October and 17 November 2026 were classified at 10 m. Land that was green in every season was taken as trees, so some perennial crops may be included. The result has not been checked on the ground.
 

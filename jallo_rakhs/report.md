@@ -29,6 +29,8 @@ The Forest Department says [837 acres here have been reserve forest since 1922, 
 
 The first job is a boundary survey: every acre of the 1922 forest, who holds it now, and on what paper. Whatever is still state land should go into the reserve before a single farmer is asked to sell.
 
+Jallo also has a zoo: [43 acres with a breeding section, a drive-in zoo, aviaries and animal enclosures](https://fw.punjab.gov.pk/wp_jallo). It stays as it is. It is not marked on these maps, because the map data does not show its edge.
+
 ## Where the land is, and why there
 
 I looked for open land beside water, old rakh land and existing public land, then kept clear of villages and housing schemes. Reserve edges follow field lines, roads and canals.

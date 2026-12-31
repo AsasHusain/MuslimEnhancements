@@ -19,7 +19,7 @@ I am writing to propose a small first step towards restoring the forest at Jallo
 
 The Department's website records that 837 acres at Jallo were a reserve forest from 1922, and that the present park was established over 456 of those acres. South of the park, at Rakh Tehra, there is still open farmland. Housing is moving towards it.
 
-I ask the Department to approve a one-year study costing Rs 80.5 million, and to plant native trees on 40 acres inside the park in the same year, at a cost of Rs 5.5 million. The study would settle the boundary of the 1922 forest, survey soil, water and wildlife, and ask the owners and tenants of 18 plots beside the park whether they would lease their land for restoration. No land would be bought. Nobody would be asked to leave a home or sell a field.
+I ask the Department to approve a one-year study costing Rs 80.5 million, and to plant native trees on 40 acres inside the park in the same year, at a cost of Rs 5.5 million. The study would settle the boundary of the 1922 forest, survey soil, water and wildlife, and ask the owners and tenants of 18 plots beside the park whether they would lease their land for restoration. The zoo at Jallo would stay as it is. No land would be bought. Nobody would be asked to leave a home or sell a field.
 
 If the results are good, a second stage would lease and restore about 296 acres over the following five years. The Department would decide that separately, with the evidence in hand.
 
