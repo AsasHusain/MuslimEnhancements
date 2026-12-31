@@ -94,11 +94,11 @@ I found no evidence that RUDA intends to use the project to sell sand, and this 
 
 ### Objection 5: Basic figures do not add up
 
-- **The riverbed.** RUDA says the bed "will be raised about 9 meters" along 14 km (4.10.1). Its barrage sill is set at 671 to 676 ft, about the level of the river there today. A bed 9 m higher would stand at 700 ft or more, above the lake's own maximum level of 698.45 ft. Taken literally it would also need about 126 million cubic metres of fill, and I found no source given for it.
-- **The water.** RUDA says the lake holds 0.22 million acre-feet (4.10.3). Spread over 14 km by 1,000 m, that needs an average depth of 19 m. The lake is about 7 m deep at the barrage and shallower upstream.
+- **The riverbed.** The text says the bed "will be raised about 9 meters" along 14 km (4.10.1). The drawing it refers to (Figure 4.6) shows a "cut river bed" and gives 9 m as the height of the walls. The text is probably a mistake for the walls, but raising a riverbed and digging one out are opposite jobs. RUDA should say which it is, how much sand would be dug out and where it would go.
+- **The water.** RUDA says this lake holds 0.22 million acre-feet (4.10.3). Spread over 14 km by the 1,200 m width it gives, that needs an average depth of 16 m, and 19 m at 1,000 m wide. The walls are 9 m tall. Press reports give the same volume, 271 billion litres, for the whole 46 km of lakes, and quote RUDA's head as saying [the first barrage will store 59 billion litres](https://www.brecorder.com/news/40364850). The assessment seems to have used the figure for the whole scheme for its first part.
 - **The width.** The summary gives the lake as 1,000 m wide and the main text gives 1,200 m, with the same volume.
 
-These may be drafting errors. They still have to be corrected, because water supply, water quality and silt all depend on them.
+These look like drafting errors. They still have to be corrected, because water supply, water quality and silt all depend on them.
 
 **Ask:** corrected drawings and volumes, checked by an independent engineer.
 
@@ -206,7 +206,7 @@ The spacing of the ramps is my judgement and should be tested on the first 2 km.
 
 This study asks for at least 1,000 cusecs and 5 mg/L of oxygen below barrage 1 at all times. No official ecological flow has been set for this reach, so 1,000 is a starting figure for the experts to test. The Marala-Ravi link canal can carry far more. India's Shahpurkandi dam takes more of the Ravi's own water, which makes the canal supply matter more.
 
-At 300 cusecs the pond takes about 100 days to change its water. At 1,371 cusecs it takes about 22. These use the pond's geometry. RUDA's impact assessment gives a volume almost four times larger, and with that figure the times are 370 and 81 days. RUDA should explain the difference.
+At 300 cusecs the pond takes about 100 days to change its water. At 1,371 cusecs it takes about 22. These use the pond's geometry. RUDA's impact assessment gives a volume almost four times larger, and with that figure the times are 370 and 81 days. The larger volume appears to belong to all three lakes together, so the shorter times are the likelier ones.
 
 **Gates and seasons.** Sources disagree about when softshells nest, so the protected season covers August to December until a survey here settles it.
 
@@ -280,7 +280,7 @@ If RUDA grants only three things, they should be one pond instead of three, clea
 - RUDA's zones were traced from published drawings, so edges can be off by some tens of metres.
 - The river layout is a target. The river will move sand after every flood, and the plan should follow it.
 - Nobody has mapped the turtle and tern nests here in anything I could find. RUDA and PCRWR list species seen, without nest or population counts.
-- RUDA's statement that the bed will be raised by 9 m conflicts with its own lake level, so the plan here does not depend on it.
+- RUDA's text says the bed will be raised and its drawing shows it being cut, so the plan here depends on neither.
 - Bridges, power lines and land ownership inside the links were not checked.
 - Costs were not estimated, apart from the land taken from building.
 - The flood, depth and pond figures are screening estimates.

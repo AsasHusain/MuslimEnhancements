@@ -25,12 +25,12 @@ The assessment says silt will settle behind the barrage. The plan for dealing wi
 
 That means digging, possibly every year, and sand sells. I found no limit on how much can be taken and no rule on who gets paid. RUDA should publish both and ban sand sales.
 
-6 | no image
-The numbers don't add up.
+6 | maps/ruda_lake_excerpt.png
+The numbers for its lake also don't add up.
 
-RUDA says it will raise the riverbed 9 m. That puts the bed above the lake's own maximum water level.
+The text says the riverbed will be raised 9 m. The drawing shows it being cut!
 
-It says the lake holds 0.22 million acre-feet. That needs an average depth of 19 m. The lake is about 7 m deep at the barrage.
+It says the lake holds 0.22 million acre-feet. That would need an average depth of at least 16 m. The walls in the drawing are only 9 m tall.
 
 7 | no image
 Phase one costs PKR 61 billion for 14 km of channel and one barrage.

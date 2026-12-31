@@ -58,11 +58,11 @@ I found no evidence that RUDA intends to use the project to sell sand, and this 
 
 ### Objection 5: Basic figures do not add up
 
-- **The riverbed.** RUDA says the bed "will be raised about 9 meters" along 14 km (4.10.1). Its barrage sill is set at 671 to 676 ft, about the level of the river there today. A bed 9 m higher would stand at 700 ft or more, above the lake's own maximum level of 698.45 ft. Taken literally it would also need about 126 million cubic metres of fill, and I found no source given for it.
-- **The water.** RUDA says the lake holds 0.22 million acre-feet (4.10.3). Spread over 14 km by 1,000 m, that needs an average depth of 19 m. The lake is about 7 m deep at the barrage and shallower upstream.
+- **The riverbed.** The text says the bed "will be raised about 9 meters" along 14 km (4.10.1). The drawing it refers to (Figure 4.6) shows a "cut river bed" and gives 9 m as the height of the walls. The text is probably a mistake for the walls, but raising a riverbed and digging one out are opposite jobs. RUDA should say which it is, how much sand would be dug out and where it would go.
+- **The water.** RUDA says this lake holds 0.22 million acre-feet (4.10.3). Spread over 14 km by the 1,200 m width it gives, that needs an average depth of 16 m, and 19 m at 1,000 m wide. The walls are 9 m tall. Press reports give the same volume, 271 billion litres, for the whole 46 km of lakes, and quote RUDA's head as saying [the first barrage will store 59 billion litres](https://www.brecorder.com/news/40364850). The assessment seems to have used the figure for the whole scheme for its first part.
 - **The width.** The summary gives the lake as 1,000 m wide and the main text gives 1,200 m, with the same volume.
 
-These may be drafting errors. They still have to be corrected, because water supply, water quality and silt all depend on them.
+These look like drafting errors. They still have to be corrected, because water supply, water quality and silt all depend on them.
 
 **Ask:** corrected drawings and volumes, checked by an independent engineer.
 
