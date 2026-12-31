@@ -19,7 +19,7 @@ A 2020 study found 50 species of fish in the Ravi.
 
 By my mapping, the park gives fish about 40% more suitable habitat, nesting river birds over 50% more, and frogs and toads six times as much.
 
-I found no count of the birds or turtles here. That survey comes first.
+I found no count of the turtles or nesting birds here. That comes first.
 
 4 | 4_sewage_treatment.jpg
 Lahore sends about 540 million gallons of untreated sewage into the Ravi every day. In December that nearly equals the river's own flow.

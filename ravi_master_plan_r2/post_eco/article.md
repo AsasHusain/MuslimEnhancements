@@ -26,7 +26,7 @@ A [survey of the Ravi in low flow](https://researcherslinks.com/current-issues/F
 | Frogs and toads | 800 | 5,000 |
 | Bats | 3,000 | 8,600 |
 
-These are estimates of land and water that fit each group's needs. They are not counts of animals. I found no survey of the turtles or nesting birds here, so the work starts with a full year of wildlife counts.
+These are estimates of land and water that fit each group's needs. They are not counts of animals. RUDA's own study lists the species here, but I found no count of nests or numbers of turtles and birds, so the work starts with a full year of wildlife counts.
 
 Shisham, kikar and willow would be planted from local seed. The sandbanks and the river grassland would be left without trees, because the birds that nest there need open ground. The nesting banks would close to walkers from March to July.
 
