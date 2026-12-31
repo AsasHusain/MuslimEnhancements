@@ -23,7 +23,7 @@ The park is well placed. It lies beside the Lahore to Wagha railway, with a stat
 
 ## 2. Policy and legal basis
 
-The 2026-27 Annual Development Programme includes a new scheme, "Development of Jallo Bird Park, Experience Zone and Command & Control Center" (GS No. 2857), at an estimated Rs 2,500 million, with Rs 50 million provided this year [4]. The programme listed it as un-approved. The work proposed here would give that scheme a healthy forest to stand in, and would tell its designers where the boundary is, which trees matter and how visitors use the park.
+The 2026-27 Annual Development Programme includes a new scheme, "Development of Jallo Bird Park, Experience Zone and Command & Control Center" (GS No. 2857), at an estimated Rs 2,500 million, with Rs 50 million provided this year [4]. The programme listed it as un-approved when it was published. Its present status should be confirmed with the Department. If work has begun, the boundary and tree surveys proposed here should start with the ground it affects. The work proposed here would give that scheme a healthy forest to stand in, and would tell its designers where the boundary is, which trees matter and how visitors use the park.
 
 ![**Figure 1.** Jallo Park and its surroundings. The first block is the group of 18 plots proposed for lease in Stage 2. The dashed line shows the wider area of Rakh Tehra, which could follow later. Boundaries are proposals and are not taken from revenue records.](fig/fig1.jpg)
 
@@ -205,7 +205,7 @@ The Department is asked to:
 1. approve, or forward for approval, a one-year PC-II for Jallo and Rakh Tehra at Rs 80.5 million (Annex A);
 2. provide Rs 5.5 million for native planting on 40 acres of the park in the same year;
 3. begin the boundary survey of the 1922 reserve forest first, and publish the result;
-4. share the design of the Jallo Bird Park scheme, and hold back any new building on wooded ground until the boundary and tree surveys are complete;
+4. share the design, site plan and present status of the Jallo Bird Park scheme, and keep any further building off wooded ground until the boundary and tree surveys are complete;
 5. name an officer to meet the residents of Tehra, Bhagwanpura, Jallo and Mandian Wala with the proposers.
 
 ## References
