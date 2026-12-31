@@ -7,6 +7,7 @@ A plan for nine public reserves in eastern Lahore: 5,197 acres in 299 numbered p
 - `maps/`: five overview maps; `maps/closeups/`: one map for each reserve, with plot numbers
 - `gis/jallo.gpkg`: plots, habitats, links, trails, gates, homes kept (UTM 43N); `gis/plots.gpkg`: plots with register text
 - `src/`: scripts
+- `pitch/`: two-page brief, cost and funding paper, cost spreadsheet; `maps/6_first_300_acres.jpg`: where to start
 
 Plots are not khasra numbers and ownership is unknown. Land use comes from 2026 satellite images and has not been checked on the ground. Jobs, water and cost figures are planning estimates.
 

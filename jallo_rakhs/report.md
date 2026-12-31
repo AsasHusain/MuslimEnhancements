@@ -186,6 +186,8 @@ For scale, the whole provincial conservancy programme is Rs 3.9 billion over fou
 
 **If the money is short, build Jallo and Rakh Tehra.** The plots that must be bought there come to 930 acres, about Rs 14 to 30 billion. Every acre of missing forest land that turns up, and every owner who prefers a swap, brings that down.
 
+**Leasing is far cheaper than buying**, and a first stage of about 300 acres would cost less than a scheme already planned for Jallo Park. The separate paper "Paying for the Rakhs of Jallo" works through this.
+
 Money could come from the provincial budget, a charge on new housing schemes in eastern Lahore, and climate funds. Gate fees should not be part of it.
 
 ## Order of work
