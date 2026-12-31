@@ -1,0 +1,114 @@
+{
+ "pop_1km": 212494.02504400004,
+ "pop_jallo_1km": 97596.14068400001,
+ "pop_2km": 471918.4572430001,
+ "pop_jallo_2km": 239452.55588800006,
+ "pop_5km": 1336820.9505420006,
+ "pop_jallo_5km": 935545.9642480002,
+ "pop_link": 271194.77296800003,
+ "eto_mm": 1586.132629157059,
+ "rain_mm": 574.8081862505744,
+ "acres": 5197.010911284231,
+ "new_acres": 4796.051018721045,
+ "now_trees": 662.0260935346378,
+ "now_crop2": 1673.8149070458182,
+ "now_crop1": 2372.525733172553,
+ "now_bare": 72.95697429284587,
+ "now_built": 14.240571106257203,
+ "now_water": 0.8926884780489794,
+ "buy_crop_acres": 2379.6303771914772,
+ "buy_farmed_trees": 394.80163724840355,
+ "tenure": {
+  "Already public": 401.0,
+  "Buy, or swap for equal land": 2837.0,
+  "Owner keeps, planting agreement": 208.0,
+  "Owner's choice: sell or lease": 1476.0,
+  "Stays private, yearly payment": 275.0
+ },
+ "hab": {
+  "h1": 1378.9325271226253,
+  "h2": 929.6631399402904,
+  "h3": 1523.2651316297301,
+  "h4": 362.4439897275677,
+  "h5": 208.24076554805595,
+  "h6": 236.82221030018974,
+  "h7": 120.1229986816279,
+  "h8": 275.04065079038213,
+  "h9": 3.815625369240897,
+  "h10": 103.58361063634732,
+  "h11": 55.0279558992068
+ },
+ "by_res": {
+  "HD": {
+   "plots": 21,
+   "acres": 447.614585981493,
+   "homes_kept_acres": 16.261809662802534,
+   "Buy, or swap for equal land": 447.614585981493
+  },
+  "IC": {
+   "plots": 25,
+   "acres": 455.31121121216944,
+   "homes_kept_acres": 7.471983817567136,
+   "Buy, or swap for equal land": 149.3236469172385,
+   "Owner keeps, planting agreement": 42.974261668877055,
+   "Owner's choice: sell or lease": 263.01330262605387
+  },
+  "JF": {
+   "plots": 33,
+   "acres": 400.9598925631855,
+   "homes_kept_acres": 0.0,
+   "Already public": 400.9598925631855
+  },
+  "LP": {
+   "plots": 40,
+   "acres": 674.9194125849278,
+   "homes_kept_acres": 27.607896686607944,
+   "Buy, or swap for equal land": 588.7178984223095,
+   "Owner's choice: sell or lease": 86.20151416261822
+  },
+  "MN": {
+   "plots": 21,
+   "acres": 407.10784458506527,
+   "homes_kept_acres": 5.770814485887004,
+   "Buy, or swap for equal land": 235.16752623743113,
+   "Owner keeps, planting agreement": 8.35413659049517,
+   "Owner's choice: sell or lease": 163.58618175713895
+  },
+  "PD": {
+   "plots": 26,
+   "acres": 480.90708252737653,
+   "homes_kept_acres": 9.611484390675248,
+   "Buy, or swap for equal land": 445.1483897926652,
+   "Owner keeps, planting agreement": 35.75869273471132
+  },
+  "RD": {
+   "plots": 31,
+   "acres": 689.9344992363228,
+   "homes_kept_acres": 8.203107532590725,
+   "Buy, or swap for equal land": 40.772350686467874,
+   "Owner keeps, planting agreement": 44.32179512441712,
+   "Owner's choice: sell or lease": 604.8403534254378
+  },
+  "RT": {
+   "plots": 88,
+   "acres": 1365.2157318033078,
+   "homes_kept_acres": 25.61613409266743,
+   "Buy, or swap for equal land": 930.2047899179202,
+   "Owner keeps, planting agreement": 76.4207767704117,
+   "Owner's choice: sell or lease": 358.5901651149762
+  },
+  "WS": {
+   "plots": 14,
+   "acres": 275.04065079038213,
+   "homes_kept_acres": 0.45983321972977187,
+   "Stays private, yearly payment": 275.04065079038213
+  }
+ },
+ "under1km": [
+  "IC",
+  "WS",
+  "HD"
+ ],
+ "small_sheds": 1002,
+ "bld_kept_inside": 522
+}

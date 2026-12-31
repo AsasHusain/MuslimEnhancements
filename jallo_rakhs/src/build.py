@@ -1,0 +1,6 @@
+import pandas as pd,re; P=pd.read_pickle('jl/data/reg.pkl'); s=open('jl/doc/report.md').read(); q=['','## Plot register','','How: **Public** already public. **Buy** buy or swap. **Choice** owner sells or leases. **Keep** owner keeps, planting agreement. **Pay** stays private, yearly payment. An asterisk marks quiet cores.','']
+K={'Already public':'Public','Buy, or swap for equal land':'Buy',"Owner's choice: sell or lease":'Choice','Owner keeps, planting agreement':'Keep','Stays private, yearly payment':'Pay'}
+for n,g in P.groupby('Reserve',sort=False):
+    q+=[f'### {n}: {g.acres.sum():,.0f} acres, {len(g)} plots','','| Plot | Acres | Now | Becomes | How |','|---|---|---|---|---|']+[f"| {r.id}{'*' if r.quiet else ''} | {r.acres:.0f} | {r.Now} | {r.Becomes} | {K[r.tenure]} |" for r in g.itertuples()]+['']
+open('jl/pkg/report.md','w').write(s+'\n'.join(q))
+b=open('r3/doc/build.py').read().replace('r3/pkg/','jl/pkg/').replace('r3/tmp/','jl/tmp/').replace(".replace('maps/','images/')","").replace("tr{break","h2#plot-register~.t td:first-child{white-space:nowrap}h2#plot-register{break-before:page}h2#plot-register~.t table{font-size:7.4pt;line-height:1.25}h2#plot-register~.t td{padding:2px 6px 2px 0}img[src*='1_rakhs']{width:78%;margin:8px auto}img{max-height:245mm;object-fit:contain}tr{break"); open('jl/doc/_b.py','w').write(b)
