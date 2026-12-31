@@ -6,7 +6,9 @@ Before the canals and the housing schemes, Lahore was ringed by rakhs: reserves 
 
 This plan brings the rakhs back as public land. It covers 5,197 acres in 299 numbered plots. Nobody loses a home.
 
-![The whole plan](maps/1_rakhs_of_jallo.jpg)
+![](maps/1_nine_reserves.jpg)
+
+**Figure 1.** The nine reserves, the green links between them and the main path. Boundaries are proposals.
 
 ## The plan in short
 
@@ -47,9 +49,9 @@ Three green links join them: the old stream (mapped as the Ichogil and Manhala D
 
 The links take up about 1,375 acres of narrow strips. They are not in the 5,197 acres, the plot numbers or the land price. Farmers keep title and are paid yearly to let hedges and trees grow along the edge; canal and railway land needs the owner's permission.
 
-![Jallo and Rakh Tehra](maps/2_jallo_and_rakh_tehra.jpg)
+![](maps/3_first_stage_now_and_proposed.jpg)
 
-![Six more reserves](maps/3_six_more_reserves.jpg)
+**Figure 2.** Jallo Park and the first 18 plots to lease. **a**, Land cover in 2026. **b**, Proposed habitats.
 
 ## What happens to each plot
 
@@ -63,9 +65,9 @@ Every plot has a number, a record of what is on it now, what it becomes and how 
 | Owner keeps the land, planting agreement | 13 | 208 | Orchards and nurseries beside homes |
 | Stays private, yearly payment | 14 | 275 | Hay meadows near the border |
 
-![Plots at Jallo and Rakh Tehra](maps/4_plots_jallo_and_rakh_tehra.jpg)
+![](maps/4_how_each_plot_is_secured.jpg)
 
-![Plots in the other reserves](maps/5_plots_other_reserves.jpg)
+**Figure 3.** How each plot would be secured. Plot numbers match the register.
 
 The new land today is almost all farmed: about 1,670 acres grow crops in both seasons, 2,370 acres grow one crop or lie fallow, and about 660 acres are under trees or other growth that stays green all year. The satellite reading has not been checked on the ground.
 
@@ -212,23 +214,41 @@ Money could come from the provincial budget, a charge on new housing schemes in 
 
 Plot numbers match the register at the end.
 
-![Jallo Forest](maps/closeups/1_jallo_forest.jpg)
+![](maps/closeups/1_jallo_forest.jpg)
 
-![Rakh Tehra](maps/closeups/2_rakh_tehra.jpg)
+**Figure 4.** Jallo Forest: proposed habitats and plot numbers.
 
-![Rakh Dhuri](maps/closeups/3_rakh_dhuri.jpg)
+![](maps/closeups/2_rakh_tehra.jpg)
 
-![Lila Pur](maps/closeups/4_lila_pur.jpg)
+**Figure 5.** Rakh Tehra: proposed habitats and plot numbers.
 
-![Manhala Wetlands](maps/closeups/5_manhala_wetlands.jpg)
+![](maps/closeups/3_rakh_dhuri.jpg)
 
-![Padday Grove](maps/closeups/6_padday_grove.jpg)
+**Figure 6.** Rakh Dhuri: proposed habitats and plot numbers.
 
-![Ichogil Mouth](maps/closeups/7_ichogil_mouth.jpg)
+![](maps/closeups/4_lila_pur.jpg)
 
-![Wasoyan Hay Meadows](maps/closeups/8_wasoyan_hay_meadows.jpg)
+**Figure 7.** Lila Pur: proposed habitats and plot numbers.
 
-![Hudiara Cleaning Marsh](maps/closeups/9_hudiara_cleaning_marsh.jpg)
+![](maps/closeups/5_manhala_wetlands.jpg)
+
+**Figure 8.** Manhala Wetlands: proposed habitats and plot numbers.
+
+![](maps/closeups/6_padday_grove.jpg)
+
+**Figure 9.** Padday Grove: proposed habitats and plot numbers.
+
+![](maps/closeups/7_ichogil_mouth.jpg)
+
+**Figure 10.** Ichogil Mouth: proposed habitats and plot numbers.
+
+![](maps/closeups/8_wasoyan_hay_meadows.jpg)
+
+**Figure 11.** Wasoyan Hay Meadows: proposed habitats and plot numbers.
+
+![](maps/closeups/9_hudiara_cleaning_marsh.jpg)
+
+**Figure 12.** Hudiara Cleaning Marsh: proposed habitats and plot numbers.
 
 ## What has to be checked before anyone builds
 

@@ -11,7 +11,9 @@ What it costs, how likely it is, who could fund it, and how to ask
 
 So the pitch is for Jallo and the first 300 acres. The nine reserves are the long-term direction, over 15 to 20 years.
 
-![The first 300 acres](maps/6_first_300_acres.jpg)
+![](maps/3_first_stage_now_and_proposed.jpg)
+
+**Figure 1.** Jallo Park and the first 18 plots to lease. **a**, Land cover in 2026. **b**, Proposed habitats.
 
 ## Stage 1: the first year
 

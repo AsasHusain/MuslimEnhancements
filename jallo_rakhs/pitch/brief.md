@@ -8,7 +8,9 @@ A proposal for Jallo Park and the farmland beside it, Lahore
 
 **Why now.** The province has put [a Rs 2.5 billion Jallo Bird Park, Experience Zone and Command & Control Center](https://pnd.punjab.gov.pk/system/files/FORESTRY%20%26%20WILDLIFE.pdf) in its 2026-27 budget. It was listed as un-approved, so its design may still be open. Work on next year's budget has started: [first drafts are due by 31 January 2027 and new project papers by 15 March](https://www.thenews.pk/print/1448032-punjab-depts-asked-to-prepare-2027-28-budget-proposals).
 
-![The first 300 acres](maps/6_first_300_acres.jpg)
+![](maps/3_first_stage_now_and_proposed.jpg)
+
+**Figure 1.** Jallo Park and the first 18 plots to lease. **a**, Land cover in 2026. **b**, Proposed habitats.
 
 ## What the money does
 
