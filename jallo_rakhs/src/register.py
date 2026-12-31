@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'jl/src'); from base import *; from openpyxl import Workbook; from openpyxl.styles import Font,PatternFill,Alignment,Border,Side; from openpyxl.utils import get_column_letter as gl
 P=gpd.read_file('jl/gis/jallo.gpkg',layer='plots'); SH={'h1':'broadleaf woodland','h2':'thorn woodland','h3':'grassland','h4':'wet meadow','h5':'pond','h6':'orchard','h7':'visitor meadow','h8':'hay meadow','h9':'nesting island','h10':'reed bed','h11':'settling pond'}
 P['quiet']=P.quiet.astype(str).isin(['True','1','1.0'])
-RN={'JF':'Jallo Forest','RT':'Rakh Tirrah','RD':'Rakh Dhuri','LP':'Lila Pur','MN':'Manhala Wetlands','PD':'Padday Grove','IC':'Ichogil Mouth','WS':'Wasoyan Hay Meadows','HD':'Hudiara Cleaning Marsh'}
+RN={'JF':'Jallo Forest','RT':'Rakh Tehra','RD':'Rakh Dhuri','LP':'Lila Pur','MN':'Manhala Wetlands','PD':'Padday Grove','IC':'Ichogil Mouth','WS':'Wasoyan Hay Meadows','HD':'Hudiara Cleaning Marsh'}
 def now(r):
     v=[(r.trees,'trees'),(r.crop2,'crops in both seasons'),(r.crop1,'one-season crops or fallow'),(r.bare,'bare ground'),(r.built,'buildings'),(r.water,'water')]; v=[x for x in sorted(v,reverse=True) if x[0]>=12][:3]; return ', '.join(f'{a:.0f}% {b}' for a,b in v)
 def mix(r):

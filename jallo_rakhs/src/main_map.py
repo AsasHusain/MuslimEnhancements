@@ -3,7 +3,7 @@ m=M(445900,3480300,464300,3507700,5.5); m.ground(); m.towns(); m.roads(1.05); m.
 T_=LY['trails']; main=T_[T_.res.isin(['loop','north','south','east'])].geometry; m.line(main,'#c8452c',4.6,('#fffaf0',2.4,1),dash=(15,8))
 m.start()
 ac=LY['plots'].groupby('res').acres.sum()
-LB={'JF':(450150,3494050,'Jallo Forest'),'RT':(450350,3491950,'Rakh Tirrah'),'RD':(453750,3488300,'Rakh Dhuri'),'LP':(457050,3493650,'Lila Pur'),'MN':(458420,3489950,'Manhala\nWetlands'),'PD':(459800,3490880,'Padday\nGrove'),'IC':(451800,3505130,'Ichogil Mouth'),'WS':(455470,3501550,'Wasoyan\nHay Meadows'),'HD':(460700,3482130,'Hudiara Cleaning Marsh')}
+LB={'JF':(450150,3494050,'Jallo Forest'),'RT':(450350,3491950,'Rakh Tehra'),'RD':(453750,3488300,'Rakh Dhuri'),'LP':(457050,3493650,'Lila Pur'),'MN':(458420,3489950,'Manhala\nWetlands'),'PD':(459800,3490880,'Padday\nGrove'),'IC':(451800,3505130,'Ichogil Mouth'),'WS':(455470,3501550,'Wasoyan\nHay Meadows'),'HD':(460700,3482130,'Hudiara Cleaning Marsh')}
 for k,(x,y,t) in LB.items():
     on=k in('RT','RD','LP','PD','WS'); m.text(x,y,t,54 if k in('RT','JF','RD') else 44,'Bold','#163c25','#fbf8ef',8); n=t.count('\n'); m.text(x,y-(270 if k in('RT','JF','RD') else 235+n*175),f'{ac[k]:,.0f} acres',32,'Medium','#163c25','#fbf8ef',6)
 for r in LY['gates'].itertuples():
@@ -23,7 +23,7 @@ dv=lay('division'); hp=LY['reserves'].union_all() if hasattr(LY['reserves'],'uni
 for n,dx,dy in V:
     q=dv[dv.en==n]
     if len(q)==0: sk.append(n+'?'); continue
-    g=q.geometry.iloc[0]; nm={'Manhala':'Manhala','Paragon city':'Paragon City','Lila Pur':'Lila Pur village','Padday':'Padday village'}.get(n,n)
+    g=q.geometry.iloc[0]; nm={'Manhala':'Manhala','Tirrah':'Tehra','Paragon city':'Paragon City','Lila Pur':'Lila Pur village','Padday':'Padday village'}.get(n,n)
     if not any(m.text(g.x+a,g.y+b_,nm,28,'Medium','#3b352d','#fbf8ef',5,force=False) for a,b_ in((0,0),(0,-200),(0,200),(350,0),(-350,0))): sk.append(n)
 print('skipped',sk)
 m.text(461300,3494500,'INDIA',52,'SemiBold','#8d8579',None)

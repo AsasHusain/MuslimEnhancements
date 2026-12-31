@@ -2,7 +2,7 @@
 
 A plan for nine public reserves in eastern Lahore, owned by the public, run with the villages, open to everyone.
 
-Before the canals and the housing schemes, Lahore was ringed by rakhs: reserves of thorn forest and grazing land. Jallo Park is what is left of one. The Forest Department's own atlas still files it as "Jallo Park / Rakh Tehra". The farmland south of the park is mapped as Rakh Tirrah, and two more blocks across the BRB canal are mapped as Rakh Dhuri and Rakh Padri.
+Before the canals and the housing schemes, Lahore was ringed by rakhs: reserves of thorn forest and grazing land. Jallo Park is what is left of one. The Forest Department's own atlas still files it as "Jallo Park / Rakh Tehra". The farmland south of the park carries the same name (some maps spell it Rakh Tirrah), and two more blocks across the BRB canal are mapped as Rakh Dhuri and Rakh Padri.
 
 This plan brings the rakhs back as public land. It covers 5,197 acres in 299 numbered plots. Nobody loses a home.
 
@@ -34,7 +34,7 @@ I looked for open land beside water, old rakh land and existing public land, the
 | Reserve | Acres | Plots | Why this place | What it becomes |
 |---|---|---|---|---|
 | Jallo Forest | 401 | 33 | Existing forest, station, lake and garden | Old plantation slowly turned into native woodland |
-| Rakh Tirrah | 1,365 | 88 | Old rakh land, still open, with housing closing in from the south | Thorn woodland, grassland and five ponds |
+| Rakh Tehra | 1,365 | 88 | Old rakh land, still open, with housing closing in from the south | Thorn woodland, grassland and five ponds |
 | Rakh Dhuri | 690 | 31 | Old rakh land beside the BRB canal | The largest open grassland, grazed in turns |
 | Manhala Wetlands | 407 | 21 | Lies along the old stream | A chain of ponds and reed edges |
 | Hudiara Cleaning Marsh | 448 | 21 | Beside the drain, soon after it enters Pakistan | Settling ponds and reed beds, screened by woodland |
@@ -47,7 +47,7 @@ Three green links join them: the old stream (mapped as the Ichogil and Manhala D
 
 The links take up about 1,375 acres of narrow strips. They are not in the 5,197 acres, the plot numbers or the land price. Farmers keep title and are paid yearly to let hedges and trees grow along the edge; canal and railway land needs the owner's permission.
 
-![Jallo and Rakh Tirrah](maps/2_jallo_and_rakh_tirrah.jpg)
+![Jallo and Rakh Tehra](maps/2_jallo_and_rakh_tehra.jpg)
 
 ![Six more reserves](maps/3_six_more_reserves.jpg)
 
@@ -63,7 +63,7 @@ Every plot has a number, a record of what is on it now, what it becomes and how 
 | Owner keeps the land, planting agreement | 13 | 208 | Orchards and nurseries beside homes |
 | Stays private, yearly payment | 14 | 275 | Hay meadows near the border |
 
-![Plots at Jallo and Rakh Tirrah](maps/4_plots_jallo_and_rakh_tirrah.jpg)
+![Plots at Jallo and Rakh Tehra](maps/4_plots_jallo_and_rakh_tehra.jpg)
 
 ![Plots in the other reserves](maps/5_plots_other_reserves.jpg)
 
@@ -87,7 +87,7 @@ Pakistan's Land Acquisition Act of 1894 pays [market value plus 15%](http://punj
 8. **Compulsory purchase is the last resort**: only for empty land, only where one plot blocks a pond or a link, and only after a public hearing.
 9. **The land can never be resold.** If any plot stops being a reserve, the family that sold it gets first right to buy it back at the price paid.
 
-If a village refuses, its plots are dropped and the reserve is redrawn. Rakh Tirrah and Manhala work on their own.
+If a village refuses, its plots are dropped and the reserve is redrawn. Rakh Tehra and Manhala work on their own.
 
 ## Who runs it
 
@@ -97,7 +97,7 @@ Each reserve has a village committee that decides grazing turns, fodder and fire
 
 The law already allows part of this. Government land can be declared a public wildlife reserve, and [private land can join as a private reserve through a management agreement](https://pwl.gop.pk/wildlife-protected-areas/). The province also began a [community conservancy programme in 2025](https://fw.punjab.gov.pk/index.php/wildlife-conservation-habitat-restoration). It relies partly on regulated hunting; this plan has no hunting.
 
-A [five-mile strip along the whole border](https://fw.punjab.gov.pk/system/files/WILDLIFE%20SANCTUARIES%20IN%20PUNJAB.pdf) is already listed as a public wildlife reserve. Every new reserve here except Rakh Tirrah lies wholly or largely inside that strip.
+A [five-mile strip along the whole border](https://fw.punjab.gov.pk/system/files/WILDLIFE%20SANCTUARIES%20IN%20PUNJAB.pdf) is already listed as a public wildlife reserve. Every new reserve here except Rakh Tehra lies wholly or largely inside that strip.
 
 ## What people get
 
@@ -121,7 +121,7 @@ Jallo is already where eastern Lahore goes on a Sunday. The plan spreads that ou
 |---|---|---|
 | Jallo station: main gate | Train, bus, car | Boating lake, picnic lawns, playground, cycle hire, toilets, prayer space |
 | Botanical Garden | Car, bus | Existing garden and butterfly house, school visits, native plant nursery |
-| Tirrah | On foot from the village | Cricket and kabaddi grounds, weekly market |
+| Tehra | On foot from the village | Cricket and kabaddi grounds, weekly market |
 | Mandian Wala | Village road | Picnic meadow, pond hide |
 | BRB canal | Canal path | Grassland walks, campsite, horse and cycle rides |
 | Taqipur station | Rail halt | Pond walks, permit fishing at one pond |
@@ -130,7 +130,7 @@ Jallo is already where eastern Lahore goes on a Sunday. The plan spreads that ou
 | Wagah | GT Road | Stream walk before the flag ceremony |
 | Ichogil | Village road | Small gate, one hide |
 
-- **The Rakh circuit** is a 29 km loop: Jallo, Rakh Tirrah, the canal bank, Rakh Dhuri, Manhala, Lila Pur, and back along the railway.
+- **The Rakh circuit** is a 29 km loop: Jallo, Rakh Tehra, the canal bank, Rakh Dhuri, Manhala, Lila Pur, and back along the railway.
 - **Quiet cores** have no paths. They sit in the middle of five reserves, so animals can breed while the edges stay busy.
 - **Families come first.** Women guards at every gate, clean toilets, benches in shade, lights only near the main gate, last entry before sunset.
 - **No new resorts, zoos or theme parks.** Food stalls go to village families at a low fixed rent.
@@ -184,7 +184,7 @@ Land is more than nine tenths of the money. Sellers near Barki Road ask [about R
 
 For scale, the whole provincial conservancy programme is Rs 3.9 billion over four years. Land here gets dearer as the city moves east, so waiting costs money.
 
-**If the money is short, build Jallo and Rakh Tirrah.** The plots that must be bought there come to 930 acres, about Rs 14 to 30 billion. Every acre of missing forest land that turns up, and every owner who prefers a swap, brings that down.
+**If the money is short, build Jallo and Rakh Tehra.** The plots that must be bought there come to 930 acres, about Rs 14 to 30 billion. Every acre of missing forest land that turns up, and every owner who prefers a swap, brings that down.
 
 Money could come from the provincial budget, a charge on new housing schemes in eastern Lahore, and climate funds. Gate fees should not be part of it.
 
@@ -193,7 +193,7 @@ Money could come from the provincial budget, a charge on new housing schemes in 
 | When | What |
 |---|---|
 | Year 1 | Trace the 1922 forest boundary. Freeze new housing approvals inside the reserve edges. Village meetings. Soil, water, bird and mammal surveys. Safe drinking water beside Hudiara Drain |
-| Years 1 to 4 | Jallo and Rakh Tirrah: purchase, first ponds, nursery, gates |
+| Years 1 to 4 | Jallo and Rakh Tehra: purchase, first ponds, nursery, gates |
 | Years 3 to 7 | Manhala, Rakh Dhuri, Wasoyan payments, a small test marsh at Hudiara |
 | Years 6 to 12 | Lila Pur, Padday, Ichogil, the full circuit; the full marsh only if the test works |
 
@@ -257,7 +257,7 @@ How: **Public** already public. **Buy** buy or swap. **Choice** owner sells or l
 | JF-32 | 6 | 70% one-season crops or fallow, 16% trees, 14% bare ground | 100% broadleaf woodland | Public |
 | JF-33 | 14 | 53% one-season crops or fallow, 43% trees | 66% broadleaf woodland, 34% thorn woodland | Public |
 
-### Rakh Tirrah: 1,365 acres, 88 plots
+### Rakh Tehra: 1,365 acres, 88 plots
 
 | Plot | Acres | Now | Becomes | How |
 |---|---|---|---|---|
