@@ -1,7 +1,7 @@
 1 | maps/5_what_the_channel_covers.jpg
-RUDA plans to put the Ravi at Lahore in a 1 km wide channel, hold it with three barrages and build a city on both banks.
+I'm Pakistani, I love the Ravi, and I worry about our future as floods and heat get worse.
 
-I read its environmental assessment for the first phase and mapped what is there today. These are my objections.
+RUDA plans to put the river in a 1 km wide channel with three barrages and build a city on both banks. I read its assessment for the first phase. These are my objections.
 
 2 | no image
 The channel covers about 2,500 acres of bare sandbank, where turtles and river birds nest.
@@ -40,7 +40,12 @@ If RUDA goes ahead anyway, I drew what can still be saved: one lake instead of t
 
 Even then, turtles keep only about 36% of today's habitat.
 
-9 | maps/3_north_syphon_and_pond.jpg, maps/2_south_free_river.jpg
+9 | maps/2_south_free_river.jpg
+Floods and heat are getting worse in Pakistan. Lahore needs a river with room to flood, forests that cool the air, and open ground where rain can soak in.
+
+The Ravi can still give us that. I want the children growing up here now to know it as a living river.
+
+10 | maps/3_north_syphon_and_pond.jpg
 Full study, with maps, sources and limits: [LINK]
 
 The habitat figures are my estimates from satellite maps. They are not animal counts. I found no published count of turtle or bird nests here. RUDA should do one before building more.
