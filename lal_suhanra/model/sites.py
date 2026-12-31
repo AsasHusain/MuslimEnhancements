@@ -1,0 +1,15 @@
+import json
+K=1000
+S=[('Watch post','Rahimwala',210.95,3243.75),('Watch post','Kharbanwala',220.6,3243.85),('Watch post','Daharwala',225.1,3240.6),('Watch post','Lanjuwala',222.65,3237.9),('Watch post','Hussainewali',219.9,3233.5),('Watch post','Gahnewala',210.85,3234.3),('Watch post','Mehasarwala',213.6,3237.6),('Watch post','Patisar North',201.6,3254.6),('Watch post','Maheshwali',202.6,3247.3),('Watch post','Barwala',213.3,3261.7),('Watch post','Forest Distributary',207.2,3254.9),('Watch post','Shah Distributary',199.0,3244.4),('Watch post','Ukanwali',205.3,3241.2),('Watch post','Samel',206.3,3234.6),
+('Herder gate','Dittawala Gate',214.9,3244.24),('Herder gate','Kharbanwala Gate',221.7,3244.08),('Herder gate','Gahnewala Gate',212.3,3233.34),('Herder gate','Diggi Gate',218.5,3233.2),('Herder gate','Panjkot East Gate',225.58,3242.3),('Herder gate','Khotewala Gate',210.52,3236.6),
+('Release pen','Wild ass pen',212.6,3242.8),('Release pen','Blackbuck pen',216.4,3238.6),('Release pen','Chinkara pen',219.4,3241.8),('Release pen','Rhino pen',203.95,3249.0),('Release pen','Barasingha pen',206.2,3249.2),
+('Animal hospital','Lal Suhanra Animal Hospital',205.75,3246.6),('Vulture ground','Bohranwali Vulture Ground',215.1,3239.0),
+('Visitor hide','Patisar Hide',200.50,3250.85),('Visitor hide','Lasurwali Hide',200.95,3248.95),('Visitor hide','Panjkot Tibba Hide',222.9,3241.4),('Visitor hide','Dittawala Hide',214.5,3243.05),
+('Visitor gate','National Park Colony Gate',207.95,3261.3),('Visitor gate','Girwanwali Gate',202.4,3242.75),
+('Village camp','Karimdad Tibba Camp',218.6,3247.4),('Village camp','Nawanwala Camp',211.9,3249.4),
+('Rohi house','Dhaulu Rohi House',217.75,3255.35),('Rohi house','Saranwala Rohi House',220.3,3254.0),('Rohi house','Sillanwala Rohi House',207.0,3236.4),('Rohi house','Naubaharwala Rohi House',234.9,3243.3),('Rohi house','Miansar Rohi House',217.6,3239.9),
+('Big pond','Nursarwala Pond',214.9,3255.9),('Big pond','Khetranwala Pond',218.9,3251.2),('Big pond','Parkhuwala Pond',216.6,3250.4),('Big pond','Nawanwala Pond',211.3,3248.2),('Big pond','Karimdadwala Pond',217.3,3245.9),('Big pond','Sikandarwala Pond',223.1,3248.4),('Big pond','Lanjuwala Pond',222.2,3238.95),('Big pond','Qadirpur Pond',215.7,3237.75),('Big pond','Malikwala Pond',225.6,3250.7),('Big pond','Rathwala Pond',230.2,3247.0),('Big pond','Randuwala Pond',235.2,3248.8),('Big pond','Chorwala Pond',229.4,3238.8),
+('Canal bridge','Ladam Sar Bridge',205.22,3250.55)]
+json.dump([(t,n,x*K,y*K,'',0,'') for t,n,x,y in S],open('ls/data/sites.json','w')); print(len(S))
+LN={'Karimdad Lane':[(217.4,3246.2),(216.0,3245.2),(214.9,3244.24),(214.75,3243.0),(214.1,3241.6),(213.55,3240.2),(213.3,3239.2),(212.6,3238.0),(211.85,3236.3),(212.1,3234.7),(212.3,3233.34),(213.4,3231.9),(214.3,3230.9)],'Panjkot Lane':[(223.1,3248.0),(222.4,3246.2),(221.7,3244.08),(221.5,3242.3),(221.35,3240.1),(222.2,3239.0),(221.3,3237.2),(219.8,3235.3),(219.0,3233.9),(218.5,3233.2),(218.3,3231.0)]}
+json.dump(LN,open('ls/data/lanes.json','w'))
