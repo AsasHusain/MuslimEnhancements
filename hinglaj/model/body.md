@@ -6,6 +6,8 @@ A plan for the shrine of the Mother, kept by Pakistan's Hindus, with the gorge, 
 :::
 :::
 
+![The gorge of Hinglaj from high above the Hingol, in late light, about 30 years from now. The hills come from the height model, made a quarter taller, with small crags added by the painter. The cave lies behind the bend of the trees.](fig/front.jpg)
+
 ::: abstract
 **The plan.** Put Hinglaj Mata in the hands of a board whose 15 members are all Pakistani Hindus, with its seats fixed by law. Restore the cave, the old rites and the older stops of the pilgrimage. Keep 35,640 acres of hill and river around it as one guarded reserve. Nobody is moved and no village is bought.
 
@@ -132,7 +134,7 @@ On the floor above sits the Mother. She has no carved figure. She is stone, cove
 
 **Carved images have their own homes.** Five small shrines stand on the last stretch of the path: Ganesh, Kali, Hanuman, Bhimalochan Bhairav, and one the pilgrims' council chooses. Each is a stone room three metres square, open in front. Carvers and painters from Pakistan's Hindu communities make the images. They are paid to train two apprentices each. Shrines that stand today are repaired first.
 
-![**Figure 1.** The cave as it is known from one open photograph, the accounts of 1840 and 1907 and later writers, with the changes proposed. Sizes are judged from the height of people in the photograph. No measured survey has been published.](fig/cave.jpg)
+![**Figure 1.** The cave as it is known from one open photograph, the accounts of 1840 and 1907 and later writers, with the changes proposed. Sizes are judged from the height of people in the photograph. No measured survey has been published. Lamps, flowers and people are the painter's.](fig/cave.jpg)
 
 **The well and the tanks.** The gazetteer tells of a well beside the shrine with no known bottom, and of a pool where swimmers dived through an underground passage. The well is found, cleaned and tested. If it is safe, each pilgrim takes home a small clay flask of it. The pool of Aneel Kundh in the hills above is visited with a guide, in groups of 12. Nobody dives.
 
@@ -169,7 +171,7 @@ Water half a metre deep at that speed takes a grown man off his feet. The flood 
 
 An engineer must redo this table with a survey before anything is built.
 
-![**Figure 2.** Mandir Ghati. Grey, orange and dashed red outlines are buildings that stand today. Contours come from a 30 m height model. The cave is drawn to its likely size. Its exact place must be surveyed.](fig/site.jpg)
+![**Figure 2.** Mandir Ghati. Pale, orange and dashed red outlines are buildings that stand today. Contours come from a 30 m height model. The cave is drawn to its likely size. Its exact place must be surveyed.](fig/site.jpg)
 
 ![**Figure 3.** Simple layouts of the main buildings, the bathing tank and one camp block. The architect will change them after the survey.](fig/plans.jpg)
 
@@ -235,7 +237,7 @@ A visitor who travels alone may also come, on a booked day, for $30. That pays f
 
 ### Seeing the Mother without the crush
 
-![**Figure 5.** People waiting, hour by hour, in a year when 300,000 come. Speeds through the cave are our assumptions and must be timed at the next yatra.](fig/crowd.png)
+![**Figure 5.** People waiting, hour by hour, in a year when 300,000 come. Speeds through the cave are our assumptions and must be timed at the next yatra. The dabs of colour stand for a crowd and are not a count.](fig/crowd.png)
 
 Suppose all come in three days and every one of them files past the stone at 1,200 an hour. Only 29 per cent are served in those three days, and the line takes ten days to clear. People push and climb, or go home without seeing her.
 
