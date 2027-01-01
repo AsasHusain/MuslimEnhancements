@@ -55,10 +55,25 @@ def poly(g,fc,ec,lw=.8,z=2,**k): [a.add_patch(MP(np.array(h.exterior.coords),fc=
 an=-15; o=(755800,2819900); rt=lambda g:af.rotate(g,an,origin=o); road=LineString([(754700,2819582),(756263,2819103)]).parallel_offset(0); road=LineString([(754401,2819674),(756225,2819114)]); poly(C.buffer(18),'#efe1c4','#8a5a2b',1.6,1.5); main=rt(box(754700,2819880,757000,2819920)); cross=[rt(box(x,2819000,x+22,2821000)) for x in(755330,755760,756190)]; serve=rt(box(756640,2818900,756680,2821000))
 ways=shapely.union_all([main]+cross).intersection(C); poly(ways,'#fbf3e0','#b79b6a',.7,2)
 sq=rt(box(755782-110,2819900-85,755782+110,2819900+85)); gr=[rt(box(x,y,x+60,y+80)) for x in np.arange(754800,756900,70) for y in np.arange(2819330,2820700,92)]; blk=[b for b in gr if C.buffer(-8).contains(b) and not b.buffer(2).intersects(ways) and not b.buffer(8).intersects(sq) and not b.intersects(road.buffer(60))]; print('blocks that fit',len(blk)); blk=sorted(blk,key=lambda b:b.centroid.distance(sq.centroid)); N_=130; use=blk[:N_]; rest=blk[N_:]; print('used',len(use))
+free=C.buffer(-14).difference(shapely.union_all([b.buffer(7) for b in use]+[ways.buffer(5),sq.buffer(10),road.buffer(45)])); ct=[]
+for x in np.arange(754900,756800,6):
+    for y in np.arange(2819400,2820600,6):
+        g=rt(box(x,y,x+46,y+46))
+        if free.contains(g) and all(not g.intersects(h.buffer(9)) for h in ct): ct.append(g)
+ct.sort(key=lambda g:g.centroid.x); print('courts that fit',len(ct))
+near=lambda p,n,S: sorted(S,key=lambda g:g.centroid.distance(Point(p)))[:n]
+RM=near((756330,2820420),10,ct); SV=near((756420,2819700),6,[g for g in ct if g not in RM])
+def court(g,fc,ec,rf):
+    poly(g,fc,ec,.9,4); u=af.rotate(g,-an,origin=o).bounds; poly(rt(box(u[0]+8,u[1]+8,u[2]-8,u[3]-8)),'#f5ead0',ec,.7,4.1)
+    for k in range(1,6): [a.plot(*rt(LineString(l)).xy,color=ec,lw=.45,zorder=4.2) for l in (((u[0]+k*7.67,u[1]),(u[0]+k*7.67,u[1]+8)),((u[0]+k*7.67,u[3]-8),(u[0]+k*7.67,u[3])),((u[0],u[1]+k*7.67),(u[0]+8,u[1]+k*7.67)),((u[2]-8,u[1]+k*7.67),(u[2],u[1]+k*7.67)))]
+    p=g.centroid
+    for dx,dy in((-6,-5),(6,4),(-3,7)): a.add_patch(Circle((p.x+dx,p.y+dy),4.2,fc='#7fa066',ec='#3f5a33',lw=.4,zorder=4.3))
+[court(g,'#b86a6f','#5a1d2c',0) for g in RM]; [court(g,'#8a86ab','#2f2c52',0) for g in SV]; print('rooms',len(RM),'sevak',len(SV),[round(g.centroid.x-756000) for g in SV])
+SE=use[:4]
 for b in use:
     poly(b,'#f7ecd6','#8a5a2b',.9,3); c=af.rotate(b,-an,origin=o); x0,y0,x1,y1=c.bounds
     for j in range(5):
-        for x in(x0+3,x0+33): poly(rt(box(x,y0+18+j*9.6,x+24,y0+25.2+j*9.6)),'#e3a25b','#8a4f1c',.35,4)
+        for x in(x0+3,x0+33): poly(rt(box(x,y0+18+j*9.6,x+24,y0+25.2+j*9.6)),'#b5433a' if b in SE else '#e3a25b','#8a4f1c',.35,4)
     poly(rt(box(x0+3,y0+8,x1-3,y0+15)),'#8fb6c4','#3f6f80',.35,4); poly(rt(box(x0+3,y0+1,x1-3,y0+5.5)),'#9dbb84','#4f7a45',.35,4); poly(rt(box(x0+3,y0+71,x1-3,y0+77)),'#f3e3b8','#8a5a2b',.35,4)
 [poly(b,'none','#8a5a2b',.7,3,ls=(0,(4,3))) for b in rest]
 poly(sq,'#fdf5e2','#8a5a2b',1.2,3.5); [poly(rt(box(755782-90+u*48,2819900-62,755782-90+u*48+36,2819900-38)),'#c95b3a','#5a1d0c',.9,4.5) for u in range(4)]; poly(rt(box(755782-60,2819900+15,755782+60,2819900+65)),'#d98e4a','#3a1d0c',1,4.5)
@@ -70,6 +85,6 @@ while n<520:
     x,y=rng.uniform(754900,756800),rng.uniform(2819300,2820540); p=Point(x,y)
     if bel.contains(p) and not ways.buffer(6).contains(p) and not road.buffer(18).contains(p) and not stop.buffer(6).contains(p): r=rng.uniform(4,7.5); a.add_patch(Circle((x+2,y-2),r,fc='#3a2e20',alpha=.25,lw=0,zorder=5)); a.add_patch(Circle((x,y),r,fc=rng.choice(['#6f9158','#5f844e','#85a066']),ec='#3f5a33',lw=.4,zorder=5.1)); n+=1
 def lb(s,x,y,tx,ty,**k): a.annotate(s,(x,y),(tx,ty),ha='center',va='center',fontsize=12.5,zorder=9,arrowprops=dict(arrowstyle='-',color='#1c1c1c',lw=.9),bbox=dict(fc='#fffdf5',ec='none',pad=2.5,alpha=.9))
-lb('Mela square: bhandara, health post,\nlost children, makers’ stalls',755800,2819960,755700,2820440); lb('Shuttle stop to the temple valley, '+f'{SH/1000:.1f}'+' km by road',755360,2819490,755420,2819320); lb('One block: 500 people, water,\n25 toilets, planted bed',755560,2820180,755200,2820300); lb('Jand and kikar windbreak',756600,2819620,756640,2819400); 
+lb('Mela square: bhandara, health post,\nlost children, temple dress store',755800,2819960,755690,2820445); lb('Four halls with walls and roofs,\nused all winter',*np.array(SE[-1].centroid.coords[0]),755250,2820420); lb('Family rooms, ten courts of 30',*np.array(RM[3].centroid.coords[0]),756020,2820500); lb('Sevak Nagar, homes\nfor the staff',*np.array(SV[0].centroid.coords[0]),756690,2819540); lb('Shuttle stop to the temple valley, '+f'{SH/1000:.1f}'+' km by road',755360,2819490,755420,2819320); lb('One block: 500 people, water,\n25 toilets, planted bed',755100,2819700,755000,2820110); lb('Jand and kikar windbreak',756350,2819485,756560,2819390); 
 a.text(754990,2819530,'road from Aghor',rotation=-17,fontsize=10.5,style='italic',zorder=8,bbox=dict(fc='#f6efdd',ec='none',pad=1,alpha=.7)); a.plot([754900,755100],[2819305]*2,color='#1c1c1c',lw=2,zorder=9); a.text(755000,2819313,'200 m',ha='center',va='bottom',fontsize=11,zorder=9); a.annotate('',(756800,2820540),(756800,2820480),arrowprops=dict(arrowstyle='-|>',color='#1c1c1c',lw=1.6),zorder=9); a.text(756800,2820462,'N',ha='center',fontsize=13,zorder=9); f.text(.012,.962,'Yatri Nagar, the camp',fontsize=18); f.savefig('hg/doc/fig/camp.png',dpi=280)
 for n in('plans','camp'): q=Image.open(f'hg/doc/fig/{n}.png').convert('RGB'); q.save(f'hg/doc/fig/{n}.jpg',quality=90); q.resize((2000,int(2000*q.height/q.width)),Image.LANCZOS).save(f'hg/tmp/{n}.png')
