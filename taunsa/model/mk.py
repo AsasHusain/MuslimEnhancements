@@ -1,0 +1,10 @@
+g=open('ls/src/lrend.py').read().replace("""replace("cm/","ls/")""","""replace("cm/","ts/").replace('32643','32642')""").replace("sys.path[:0]=['ls/src','jl/src','cm/src']","sys.path[:0]=['ts/src','jl/src','cm/src']").replace("WN['ls']=(196000,3228000,240000,3268000)","WN['ts']=(664000,3372000,688000,3418000)")
+g=g[:g.index("NM.update(")]
+# cm/src/rend.py itself is read from its own place
+g=g.replace("t=open('ts/src/rend.py')","t=open('cm/src/rend.py')")
+g+='''
+NM.update({1:'Shisham forest',2:'Kikar and shisham wood',3:'Lai, tamarisk thicket',5:'Kana and kahi, tall grass',6:'Dub, short grazing lawn',7:'Dib and nar, reed marsh',8:'Obhan, riverside poplar',10:'Bare sand for nests',12:'River and dhand',13:'Farm plots that stay'})
+GC.update({1:'#4f6545',2:'#6d8254',3:'#8f8a68',5:'#c5b981',6:'#d9d0a4',7:'#8aa57c',8:'#66805a',10:'#efe7d6',12:'#4d86a0',13:'#d3c9a6'})
+TR[3]=[(210,(1.1,2.3),['#6f7350','#80805a','#8d7f66','#5f6b48']),(8,(2.2,3.6),['#56713f'])]; TR[8]=[(150,(2.6,5.2),['#4a7350','#5c8560','#3c6546','#7a9a6e'])]; TR[10]=[(1.5,(.7,1.3),['#9a9a72'])]; TR[5]=[(.9,(2.8,4.8),['#4f7044','#5d7c48']),(430,(.6,1.3),['#b0a266','#c2b376','#a29a5e','#d2c78d','#929b62'])]; TR[13]=[(1.2,(2.4,4.),['#4f6b3c','#5b7545'])]
+'''
+open('ts/src/lrend.py','w').write(g)

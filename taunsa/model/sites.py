@@ -1,0 +1,16 @@
+import json; K=1000
+S=[('Watch post','Bhairwala',677.05,3381.85),('Watch post','Langah Nala',674.15,3380.35),('Watch post','Matilwala',678.5,3381.95),('Watch post','Chajrewali',674.55,3390.6),('Watch post','Chajrewala Patan',671.95,3391.75),('Watch post','Gadi Sandil',671.85,3383.8),('Watch post','Khu Chajrewali',676.5,3392.3),('Watch post','Dogewala',678.95,3393.6),('Watch post','Murliwala',672.85,3395.4),('Watch post','Dairewala Pattan',670.75,3396.9),('Watch post','Sabhawala',678.0,3400.0),('Watch post','Yaranwala',672.75,3403.3),('Watch post','Bait Gujji',677.5,3407.3),('Watch post','Khuni Wah',674.75,3410.3),
+('River station','Barrage River Station',678.45,3377.15),('River station','Lumbarwala River Station',679.05,3385.1),('River station','Phulan River Station',676.9,3394.9),('River station','Bakhri River Station',676.35,3403.0),
+('Flood mound','Bhairwala North Mound',675.9,3381.65),('Flood mound','Bhairwala Middle Mound',676.75,3380.45),('Flood mound','Bhairwala South Mound',676.55,3379.15),('Flood mound','Langah Mound',674.55,3379.75),('Flood mound','Matilwala Mound',678.85,3381.35),('Flood mound','Sangiwala Mound',679.55,3379.05),('Flood mound','Nishanwala Mound',675.9,3387.4),('Flood mound','Chajrewali Mound',674.95,3389.6),('Flood mound','Sabqanwali Mound',676.4,3393.0),('Flood mound','Darkhanwala Mound',673.35,3388.9),
+('People’s flood mound','Murliwala Flood Mound',673.6,3397.2),('People’s flood mound','Fatehwala Flood Mound',674.3,3400.2),('People’s flood mound','Kharorewala Flood Mound',674.5,3395.0),('People’s flood mound','Basti Usman Flood Mound',676.2,3383.9),
+('Release pen','Rhino pen',675.55,3379.75),('Release pen','Buffalo pen',678.7,3380.55),('Release pen','Barasingha pen',679.1,3382.3),('Release pen','Hog deer pen',674.9,3381.2),
+('Gharial house','Taunsa Gharial and Turtle House',679.75,3377.85),('Animal hospital','Taunsa Animal Hospital',676.5,3377.45),
+('River house','Basti Shaikhan River House',678.95,3376.55),('River house','Makwal River House',673.5,3379.2),('River house','Bait Gujji River House',677.9,3406.6),('River house','Chajrewala River House',671.55,3390.9),
+('Boat landing','Basti Shaikhan Ghat',678.35,3376.35),('Boat landing','Sabhawala Ghat',677.75,3399.55),('Boat landing','Chajrewali Ghat',675.6,3391.35),('Boat landing','Bait Gujji Ghat',677.2,3406.35),
+('Visitor hide','Dhand Hide',678.55,3378.75),('Visitor hide','Bund Hide',680.1,3382.5),('Visitor hide','Otter Hide',678.95,3384.75),('Visitor hide','Sandbank Hide',675.9,3398.6),
+('Visitor gate','Barrage Gate',677.0,3376.35),('Boat camp','Obhan Camp',678.2,3385.6),('Boat camp','Sandbank Camp',676.3,3397.1),
+('Nesting islands','Kharanwali Sands',676.9,3398.1),('Nesting islands','Faiz Muhammad Sands',679.0,3395.6),('Nesting islands','Juglani Sands',675.6,3404.4),('Nesting islands','Dosa Sands',676.4,3410.9)]
+json.dump([(t,n,x*K,y*K,'',0,'') for t,n,x,y in S],open('ts/data/sites.json','w')); print(len(S))
+# deep pools where nets stay out, only where the fishers themselves agree
+P=[('Barrage Pool',677.55,3377.9),('Bhairwala Pool',677.2,3381.3),('Lumbarwala Pool',677.55,3384.4),('Chandiwal Pool',676.75,3389.6),('Chajrewali Pool',678.6,3393.0),('Gurmani Bend Pool',681.0,3395.5),('Khojewali Pool',677.6,3398.6),('Juglani Pool',676.15,3403.4)]
+json.dump([(n,x*K,y*K) for n,x,y in P],open('ts/data/pools.json','w'))

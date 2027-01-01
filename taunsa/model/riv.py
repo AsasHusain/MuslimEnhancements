@@ -1,0 +1,2 @@
+import json,re; d=json.load(open('ts/data/gn.json')); print(len(d),d[0]); from collections import Counter; print(Counter(x[1] for x in d).most_common(30)); print(sorted([(a[0],a[1],round(a[2]/1e3,1),round(a[3]/1e3,1)) for a in d if 668e3<a[2]<681.5e3 and 3374e3<a[3]<3384.5e3],key=lambda t:-t[3]))
+print([(a[0],a[1],round(a[2]/1e3,1),round(a[3]/1e3,1)) for a in d if a[1] not in('PPL','PPLW','PPLQ','WLL','PPLL')and 664e3<a[2]<690e3][:150])
